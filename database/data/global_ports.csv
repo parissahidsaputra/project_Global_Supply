@@ -1,0 +1,851 @@
+port_code,port_name,city,country_name,country_code,latitude,longitude,status
+SGSIN,Port of Singapore,Singapore,Singapore,SG,1.2644,103.8405,Active
+CNSHA,Port of Shanghai,Shanghai,China,CN,31.2304,121.4737,Active
+NLRTM,Port of Rotterdam,Rotterdam,Netherlands,NL,51.9225,4.4791,Active
+KRPUS,Port of Busan,Busan,South Korea,KR,35.1016,129.0322,Active
+USLAX,Port of Los Angeles,Los Angeles,United States,US,33.7288,-118.262,Active
+MYPKG,Port Klang,Klang,Malaysia,MY,3,101.4,Active
+IDTPP,Tanjung Priok,Jakarta,Indonesia,ID,-6.11,106.88,Active
+BEANR,Port of Antwerp,Antwerp,Belgium,BE,51.2194,4.4025,Active
+DEHAM,Port of Hamburg,Hamburg,Germany,DE,53.5488,9.9872,Active
+HKHKG,Port of Hong Kong,Hong Kong,Hong Kong,HK,22.3333,114.12,Active
+AEJEA,Jebel Ali Port,Dubai,United Arab Emirates,AE,24.9857,55.0273,Active
+CNNGB,Port of Ningbo-Zhoushan,Ningbo,China,CN,29.8683,121.544,Active
+CNCAN,Port of Guangzhou,Guangzhou,China,CN,23.1291,113.2644,Active
+CNTAO,Port of Qingdao,Qingdao,China,CN,36.0671,120.382,Active
+CNSZX,Port of Shenzhen,Shenzhen,China,CN,22.5431,114.0579,Active
+LKCON,"Port of Considineville","Considineville","Sri Lanka",LK,5.447414,82.569025,Active
+TCHER,"Port of Herzogtown","Herzogtown","Turks and Caicos Islands",TC,22.628346,-69.989363,Active
+CYLAU,"Laurieton Terminal","Laurieton","Cyprus",CY,34.956205,34.162631,Active
+RUNOR,"Port of North Dorcasville","North Dorcasville","Russia",RU,58.61441,99.869284,Active
+CCLAK,"Port of Lake Lamar","Lake Lamar","Cocos (Keeling) Islands",CC,-10.410206,96.543218,Active
+PMEAS,"Port of East Stephonhaven","East Stephonhaven","Saint Pierre and Miquelon",PM,47.903468,-58.188358,Active
+SDJAD,"Port of Jadenfurt","Jadenfurt","Sudan",SD,14.71391,30.55109,Active
+NUEAS,"Port of East Brielleville","East Brielleville","Niue",NU,-18.793416,-170.680205,Active
+KEPOR,"Port of Port Roxanneburgh","Port Roxanneburgh","Kenya",KE,1.502003,36.878407,Active
+CWTIA,"Port of Tiaraside","Tiaraside","Curaçao",CW,11.370376,-69.656001,Active
+TLFRA,"Francescofurt Sea Port","Francescofurt","Timor-Leste",TL,-7.283572,125.466019,Active
+NGPOR,"Port Adolphus Harbor","Port Adolphus","Nigeria",NG,10.669655,8.975909,Active
+GDIRV,"Port of Irvington","Irvington","Grenada",GD,13.487278,-60.422955,Active
+AGLAK,"Lake Lavinia Cargo Port","Lake Lavinia","Antigua and Barbuda",AG,17.730302,-62.766414,Active
+PGSCH,"Port of Schummstad","Schummstad","Papua New Guinea",PG,-5.868748,146.651773,Active
+GSBRO,"Port of Brookburgh","Brookburgh","South Georgia",GS,-55.909247,-36.382968,Active
+MCPOR,"Port of Port Dorris","Port Dorris","Monaco",MC,42.04123,6.617535,Active
+LRREN,"Port of Rennerport","Rennerport","Liberia",LR,4.508557,-7.851932,Active
+HRPOR,"Port of Port Mazieshire","Port Mazieshire","Croatia",HR,46.760881,14.523064,Active
+STVEU,"Port of Veumborough","Veumborough","São Tomé and Príncipe",ST,1.110423,6.300025,Active
+TZLAK,"Port of Lake Austenstad","Lake Austenstad","Tanzania",TZ,-6.246354,36.319497,Active
+TNCOB,"Cobyton Cargo Port","Cobyton","Tunisia",TN,33.920968,8.84332,Active
+VUSOU,"Port of South Tatum","South Tatum","Vanuatu",VU,-16.752122,167.862656,Active
+KMEAS,"Port of East Katelyn","East Katelyn","Comoros",KM,-13.226079,42.602617,Active
+ZAALI,"Port of Aliville","Aliville","South Africa",ZA,-28.949863,22.35203,Active
+FJBRO,"Brookview Cargo Port","Brookview","Fiji",FJ,-16.16418,179.431489,Active
+LCWEN,"Wendybury Deepwater Port","Wendybury","Saint Lucia",LC,13.156606,-61.439684,Active
+NOEAS,"East Jeanettetown Deepwater Port","East Jeanettetown","Norway",NO,62.569287,9.555084,Active
+KMSOU,"Port of South Pietro","South Pietro","Comoros",KM,-14.09221,44.731454,Active
+CYGRA,"Port of Grahamfort","Grahamfort","Cyprus",CY,36.75368,31.600263,Active
+CHLAK,"Port of Lake Margarette","Lake Margarette","Switzerland",CH,47.172492,7.492064,Active
+CVZUL,"Zulabury Sea Port","Zulabury","Cabo Verde",CV,18.253005,-21.300409,Active
+FJEAS,"East Demetriuston Terminal","East Demetriuston","Fiji",FJ,-18.176551,177.352351,Active
+NCEAS,"East Palma Terminal","East Palma","New Caledonia",NC,-22.148687,167.030753,Active
+HMLAK,"Port of Lake Alysa","Lake Alysa","Heard Island and McDonald Islands",HM,-51.159564,74.050342,Active
+JELAK,"Lake Koryland Sea Port","Lake Koryland","Jersey",JE,50.646347,-0.241654,Active
+TNLAK,"Lake Lizziemouth Deepwater Port","Lake Lizziemouth","Tunisia",TN,32.389673,9.766346,Active
+GGSOU,"South Rossfurt Terminal","South Rossfurt","Guernsey",GG,50.809329,-1.694889,Active
+NCEST,"Estevanchester Harbor","Estevanchester","New Caledonia",NC,-20.798171,165.962017,Active
+BDJAC,"Port of Jacobiland","Jacobiland","Bangladesh",BD,23.377948,91.4381,Active
+HNNEW,"Port of New Ashleytown","New Ashleytown","Honduras",HN,16.440582,-85.148159,Active
+TFKUH,"Kuhlmanfurt Cargo Port","Kuhlmanfurt","French Southern and Antarctic Lands",TF,-48.205295,70.608791,Active
+BOROS,"Port of Rossieborough","Rossieborough","Bolivia",BO,-16.548464,-66.157541,Active
+ILULL,"Port of Ullrichmouth","Ullrichmouth","Israel",IL,31.654906,33.857971,Active
+NLNEW,"Port of New Pierrechester","New Pierrechester","Netherlands",NL,52.568543,7.243414,Active
+PGRYL,"Port of Ryleyville","Ryleyville","Papua New Guinea",PG,-6.176589,146.049834,Active
+SCMAX,"Port of Maxiemouth","Maxiemouth","Seychelles",SC,-5.256156,55.549001,Active
+CMGIO,"Port of Giovannybury","Giovannybury","Cameroon",CM,4.962922,13.321899,Active
+PLLAK,"Port of Lake Madge","Lake Madge","Poland",PL,53.792137,18.833898,Active
+HNHEG,"Port of Hegmannfort","Hegmannfort","Honduras",HN,15.47412,-86.315051,Active
+CYMIT,"Port of Mitchelport","Mitchelport","Cyprus",CY,36.836553,32.595998,Active
+ADELL,"Port of Ellistown","Ellistown","Andorra",AD,44.456037,2.396021,Active
+BHOLI,"Port of Olintown","Olintown","Bahrain",BH,26.476462,51.617931,Active
+CKBRA,"Bradlybury Container Terminal","Bradlybury","Cook Islands",CK,-20.113888,-160.358049,Active
+BWEAS,"Port of East Mckenna","East Mckenna","Botswana",BW,-20.249712,23.944421,Active
+TRJAS,"Port of Jasonmouth","Jasonmouth","Turkey",TR,40.469836,36.935354,Active
+PFWES,"Port of West Heather","West Heather","French Polynesia",PF,-17.002395,-149.106496,Active
+GPWES,"Port of West Kadin","West Kadin","Guadeloupe",GP,14.495952,-62.797742,Active
+MUSOU,"South Christinafurt Harbor","South Christinafurt","Mauritius",MU,-21.134105,58.879984,Active
+SNLAK,"Port of Lake Mablemouth","Lake Mablemouth","Senegal",SN,14.389185,-15.364521,Active
+PTVIN,"Port of Vincentstad","Vincentstad","Portugal",PT,39.753749,-6.973129,Active
+BLNOR,"Port of North Elroy","North Elroy","Saint Barthélemy",BL,18.73292,-64.718903,Active
+SBOBE,"Port of Oberbrunnerfort","Oberbrunnerfort","Solomon Islands",SB,-9.899079,158.124642,Active
+VADEL,"Deliaview Deepwater Port","Deliaview","Vatican City",VA,39.98347,14.350614,Active
+VELAK,"Lake Sigurd Sea Port","Lake Sigurd","Venezuela",VE,7.232966,-66.795431,Active
+SDNOR,"Port of North Emilioborough","North Emilioborough","Sudan",SD,14.929289,28.32479,Active
+BJSOU,"Port of South Oswaldville","South Oswaldville","Benin",BJ,11.323539,3.269829,Active
+SAEDW,"Port of Edwardohaven","Edwardohaven","Saudi Arabia",SA,25.366628,45.267664,Active
+ALHAL,"Halvorsonfort Cargo Port","Halvorsonfort","Albania",AL,39.289632,18.409511,Active
+GHCAL,"Caliburgh Sea Port","Caliburgh","Ghana",GH,8.449845,-0.611827,Active
+GAJAL,"Jalynville Sea Port","Jalynville","Gabon",GA,0.872097,11.98451,Active
+VEONI,"Port of Onieburgh","Onieburgh","Venezuela",VE,9.744877,-67.43414,Active
+MWQUE,"Queenieburgh Maritime Center","Queenieburgh","Malawi",MW,-15.222897,34.174982,Active
+TJTOR,"Port of Torphychester","Torphychester","Tajikistan",TJ,39.145433,69.436316,Active
+MWOSI,"Osinskimouth Cargo Port","Osinskimouth","Malawi",MW,-11.957266,34.352156,Active
+TVEAS,"Port of East Bettyside","East Bettyside","Tuvalu",TV,-7.107191,177.160743,Active
+VCSOU,"Port of South Fiona","South Fiona","Saint Vincent and the Grenadines",VC,14.209085,-61.587529,Active
+NZLAK,"Lake Lavern Cargo Port","Lake Lavern","New Zealand",NZ,-42.519316,173.75401,Active
+GIWES,"West Jordonborough Harbor","West Jordonborough","Gibraltar",GI,34.66617,-5.248596,Active
+SINOR,"Port of North Darrell","North Darrell","Slovenia",SI,46.727759,15.844877,Active
+AGSOU,"Port of South Edwardport","South Edwardport","Antigua and Barbuda",AG,16.460643,-61.758832,Active
+CDNOR,"Port of North Stephania","North Stephania","DRC",CD,-0.118746,25.68794,Active
+CGNEW,"Port of New Sidberg","New Sidberg","Congo",CG,-1.842135,16.253225,Active
+DZBIL,"Billybury Container Terminal","Billybury","Algeria",DZ,29.427338,3.469537,Active
+CZSOU,"Port of South Desiree","South Desiree","Czechia",CZ,50.099583,13.666466,Active
+ETNEW,"New Jayda Deepwater Port","New Jayda","Ethiopia",ET,8.177174,39.333944,Active
+MNPOR,"Port Masonshire Container Terminal","Port Masonshire","Mongolia",MN,44.436323,105.470801,Active
+ILNOR,"Port of North Elmiraview","North Elmiraview","Israel",IL,30.717796,35.601609,Active
+SIROW,"Rowebury Maritime Center","Rowebury","Slovenia",SI,45.970734,13.565436,Active
+NCSHA,"Port of Shanahanberg","Shanahanberg","New Caledonia",NC,-21.544758,163.623985,Active
+MWLAK,"Port of Lake Courtneychester","Lake Courtneychester","Malawi",MW,-12.872997,33.026978,Active
+CICHE,"Chelseatown Container Terminal","Chelseatown","Ivory Coast",CI,7.247573,-3.45749,Active
+AIPOR,"Port Cleta Cargo Port","Port Cleta","Anguilla",AI,18.48649,-63.684598,Active
+TZNOR,"North Watsonside Sea Port","North Watsonside","Tanzania",TZ,-5.134261,36.715178,Active
+MZTER,"Terrenceshire Sea Port","Terrenceshire","Mozambique",MZ,-17.141499,36.845245,Active
+QAVON,"Vonmouth Cargo Port","Vonmouth","Qatar",QA,25.186022,52.346015,Active
+LBDER,"Derekstad Terminal","Derekstad","Lebanon",LB,35.08749,33.896788,Active
+GPMAL,"Port of Malvinaport","Malvinaport","Guadeloupe",GP,16.720509,-60.564211,Active
+CZNOR,"Port of North Garettmouth","North Garettmouth","Czechia",CZ,48.847302,14.627762,Active
+SBCAR,"Port of Carlieshire","Carlieshire","Solomon Islands",SB,-9.324583,160.167119,Active
+TRPOR,"Port of Port Marianabury","Port Marianabury","Turkey",TR,40.321707,33.940933,Active
+BVORT,"Port of Ortizmouth","Ortizmouth","Bouvet Island",BV,-53.423983,4.290814,Active
+KRWES,"West Damaris Terminal","West Damaris","South Korea",KR,38.109352,125.609104,Active
+BYEAS,"Port of East Bereniceview","East Bereniceview","Belarus",BY,52.207265,28.39365,Active
+VUNEW,"Port of New Brandy","New Brandy","Vanuatu",VU,-14.362281,166.524154,Active
+PYWES,"West Julie Sea Port","West Julie","Paraguay",PY,-24.595207,-59.962117,Active
+KNCLE,"Port of Clementineburgh","Clementineburgh","Saint Kitts and Nevis",KN,15.549639,-60.91315,Active
+GSPOR,"Port of Port Lysannehaven","Port Lysannehaven","South Georgia",GS,-53.645212,-35.789327,Active
+RUWES,"Port of West Jaquelinchester","West Jaquelinchester","Russia",RU,61.621666,100.640974,Active
+PAVAN,"Port of Vandervortfurt","Vandervortfurt","Panama",PA,10.823264,-81.19055,Active
+AILAK,"Lake Katlynn Sea Port","Lake Katlynn","Anguilla",AI,18.348994,-64.23897,Active
+STPOR,"Port of Port Antonettaside","Port Antonettaside","São Tomé and Príncipe",ST,0.060534,5.308946,Active
+BNTUR,"Port of Turcottefort","Turcottefort","Brunei",BN,6.20768,114.326779,Active
+DZOKE,"Port of O'Keefeton","O'Keefeton","Algeria",DZ,29.060293,4.451802,Active
+TTRAT,"Port of Rathmouth","Rathmouth","Trinidad and Tobago",TT,8.8662,-59.311299,Active
+EESOU,"Port of South Rosina","South Rosina","Estonia",EE,58.028504,25.23023,Active
+UYANT,"Port of Antonioview","Antonioview","Uruguay",UY,-33.450252,-57.540009,Active
+BMKLE,"Port of Kleinmouth","Kleinmouth","Bermuda",BM,32.231878,-64.829698,Active
+GNWES,"West Christian Harbor","West Christian","Guinea",GN,10.035013,-9.386703,Active
+HUWES,"Port of West Jammiechester","West Jammiechester","Hungary",HU,47.74799,21.683533,Active
+GNROD,"Port of Rodriguezville","Rodriguezville","Guinea",GN,12.922213,-8.735877,Active
+NINEW,"New Kathryneville Harbor","New Kathryneville","Nicaragua",NI,14.627152,-85.653791,Active
+AWJER,"Jermeyfort Cargo Port","Jermeyfort","Aruba",AW,13.823645,-68.181555,Active
+ERSHE,"Port of Sheilaview","Sheilaview","Eritrea",ER,14.860259,37.731827,Active
+FJLAK,"Port of Lake Valentine","Lake Valentine","Fiji",FJ,-19.456335,178.032131,Active
+AIHEA,"Port of Heaneyshire","Heaneyshire","Anguilla",AI,19.495454,-64.968021,Active
+GRLEO,"Leonardobury Sea Port","Leonardobury","Greece",GR,40.747595,21.170924,Active
+MELAK,"Port of Lake Gayle","Lake Gayle","Montenegro",ME,41.355254,18.849653,Active
+YELAK,"Port of Lake Efren","Lake Efren","Yemen",YE,13.789074,46.869656,Active
+BRMAR,"Port of Marymouth","Marymouth","Brazil",BR,-11.895758,-56.557454,Active
+MOHER,"Port of Herzogville","Herzogville","Macau",MO,23.010547,112.982187,Active
+BMHER,"Port of Hermannstad","Hermannstad","Bermuda",BM,33.333079,-66.312185,Active
+VASOU,"South Dedrickborough Container Terminal","South Dedrickborough","Vatican City",VA,43.086669,13.09903,Active
+MRNOR,"North Adeline Cargo Port","North Adeline","Mauritania",MR,19.395231,-10.011151,Active
+SRNEW,"Port of New Devanchester","New Devanchester","Suriname",SR,2.074388,-56.349459,Active
+LUWES,"Port of West Veronaburgh","West Veronaburgh","Luxembourg",LU,51.492631,5.046397,Active
+PRJUW,"Juwanville Cargo Port","Juwanville","Puerto Rico",PR,17.539558,-67.336871,Active
+STKLI,"Port of Klingtown","Klingtown","São Tomé and Príncipe",ST,-0.511002,6.15244,Active
+TVLUC,"Port of Luciestad","Luciestad","Tuvalu",TV,-7.348265,176.265242,Active
+CRPAC,"Port of Pacochaborough","Pacochaborough","Costa Rica",CR,10.301385,-84.861092,Active
+SBLAK,"Port of Lake Alberta","Lake Alberta","Solomon Islands",SB,-6.811566,157.598114,Active
+FMNEW,"Port of New Cathryn","New Cathryn","Micronesia",FM,5.157103,158.691888,Active
+KGNEW,"Port of New Amber","New Amber","Kyrgyzstan",KG,42.856534,73.515125,Active
+DESOU,"Port of South Deshawnfort","South Deshawnfort","Germany",DE,50.597085,8.631537,Active
+SCBRA,"Port of Brandyhaven","Brandyhaven","Seychelles",SC,-5.517166,54.469823,Active
+VGPOL,"Port of Pollichfurt","Pollichfurt","British Virgin Islands",VG,17.8646,-66.00198,Active
+SBSOU,"South Ruth Deepwater Port","South Ruth","Solomon Islands",SB,-6.437373,160.761788,Active
+TNWES,"Port of West Derrickshire","West Derrickshire","Tunisia",TN,34.231772,9.004016,Active
+UMRON,"Port of Ronaldoport","Ronaldoport","United States Minor Outlying Islands",UM,19.179121,165.201781,Active
+WFKOS,"Port of Kossland","Kossland","Wallis and Futuna",WF,-12.009797,-174.649819,Active
+STWES,"Port of West Shanonview","West Shanonview","São Tomé and Príncipe",ST,2.86499,5.845109,Active
+TLWES,"Port of West Toyport","West Toyport","Timor-Leste",TL,-8.700111,125.573316,Active
+GAPOR,"Port of Port Ed","Port Ed","Gabon",GA,-1.200432,11.529899,Active
+ADSOU,"South Katlynn Deepwater Port","South Katlynn","Andorra",AD,44.468847,1.152418,Active
+VCABB,"Abbottchester Maritime Center","Abbottchester","Saint Vincent and the Grenadines",VC,14.623552,-62.587855,Active
+ILEAS,"Port of East Fabianville","East Fabianville","Israel",IL,33.045651,34.617413,Active
+GSFAY,"Port of Fayborough","Fayborough","South Georgia",GS,-52.625679,-38.203138,Active
+MFEAS,"Port of East Shemarfurt","East Shemarfurt","Saint Martin",MF,19.790799,-64.313324,Active
+RELAK,"Port of Lake Kentonfurt","Lake Kentonfurt","Réunion",RE,-22.174367,55.10157,Active
+ASEAS,"Port of East Dayneburgh","East Dayneburgh","American Samoa",AS,-13.957595,-169.451983,Active
+LYLON,"Lonieview Maritime Center","Lonieview","Libya",LY,25.62867,18.941182,Active
+ESGRE,"Port of Greenholtborough","Greenholtborough","Spain",ES,38.839294,-2.08313,Active
+AQEAS,"Port of East Ruby","East Ruby","Antarctica",AQ,-88.450694,-1.681117,Active
+JONOR,"Port of North Ethan","North Ethan","Jordan",JO,29.862675,35.58779,Active
+DOPOR,"Port of Port Vincenza","Port Vincenza","Dominican Republic",DO,17.388523,-69.411609,Active
+SOPOR,"Port of Port Fay","Port Fay","Somalia",SO,8.323682,49.286825,Active
+MCWES,"Port of West Taureanland","West Taureanland","Monaco",MC,45.556612,8.927681,Active
+PEEAS,"East Sabrynaview Maritime Center","East Sabrynaview","Peru",PE,-11.085068,-74.425827,Active
+GNPOR,"Port of Port Kaileetown","Port Kaileetown","Guinea",GN,9.653659,-8.87193,Active
+ARSOU,"Port of South Kamren","South Kamren","Argentina",AR,-34.339802,-65.568419,Active
+ATNOR,"Port of North Estellfurt","North Estellfurt","Austria",AT,48.908217,14.141408,Active
+GWWIL,"Port of Wilkinsonchester","Wilkinsonchester","Guinea-Bissau",GW,13.33475,-13.609251,Active
+CRNOR,"Port of North Alanis","North Alanis","Costa Rica",CR,8.699479,-85.516911,Active
+MDDUL,"Port of Dulceland","Dulceland","Moldova",MD,48.060444,27.506819,Active
+PSSOU,"South Kanefort Deepwater Port","South Kanefort","Palestine",PS,30.854916,36.69532,Active
+GIBRI,"Port of Briceville","Briceville","Gibraltar",GI,37.407994,-4.160962,Active
+KPRHE,"Rheabury Harbor","Rheabury","North Korea",KP,41.507222,128.317633,Active
+PFNOR,"North Niabury Harbor","North Niabury","French Polynesia",PF,-16.722666,-148.835235,Active
+YTSOU,"Port of South Isai","South Isai","Mayotte",YT,-11.292645,45.554925,Active
+GFKUV,"Port of Kuvalisborough","Kuvalisborough","French Guiana",GF,5.409467,-54.043498,Active
+GASOU,"South Maude Sea Port","South Maude","Gabon",GA,-1.355744,10.327034,Active
+AUWES,"Port of West Jed","West Jed","Australia",AU,-25.054708,131.77889,Active
+ILAND,"Andersonmouth Cargo Port","Andersonmouth","Israel",IL,29.924302,35.227046,Active
+EHMOR,"Port of Morissettemouth","Morissettemouth","Western Sahara",EH,23.660536,-11.394416,Active
+LIEAS,"Port of East Aricfurt","East Aricfurt","Liechtenstein",LI,47.999522,8.636777,Active
+MHEVA,"Port of Evansfort","Evansfort","Marshall Islands",MH,9.624688,166.163216,Active
+VCLAK,"Port of Lake Leonchester","Lake Leonchester","Saint Vincent and the Grenadines",VC,12.67642,-59.717132,Active
+BAPOW,"Port of Powlowskifort","Powlowskifort","Bosnia and Herzegovina",BA,43.200521,17.090964,Active
+KNPOR,"Port of Port Summerville","Port Summerville","Saint Kitts and Nevis",KN,18.215099,-64.081472,Active
+MOSOU,"Port of South Wendyborough","South Wendyborough","Macau",MO,22.186095,112.534024,Active
+TGNOR,"Port of North Jabarifort","North Jabarifort","Togo",TG,6.424075,0.170008,Active
+TFSOU,"Port of South Margaretta","South Margaretta","French Southern and Antarctic Lands",TF,-47.456226,69.166388,Active
+FJSHA,"Port of Shanahanbury","Shanahanbury","Fiji",FJ,-16.492525,176.197376,Active
+AGOMA,"Omaberg Sea Port","Omaberg","Antigua and Barbuda",AG,16.92856,-60.496611,Active
+BMARV,"Port of Arvelland","Arvelland","Bermuda",BM,33.187036,-66.652638,Active
+AZBRA,"Port of Brakusmouth","Brakusmouth","Azerbaijan",AZ,39.162181,45.785185,Active
+LKMCL,"Port of McLaughlinside","McLaughlinside","Sri Lanka",LK,5.861842,82.408305,Active
+VGWES,"Port of West Christbury","West Christbury","British Virgin Islands",VG,18.941853,-65.472062,Active
+MKEFR,"Efrenberg Cargo Port","Efrenberg","North Macedonia",MK,42.11342,21.126093,Active
+ASPOR,"Port Eldridgeburgh Maritime Center","Port Eldridgeburgh","American Samoa",AS,-16.237978,-171.741442,Active
+GRWES,"Port of West Isaac","West Isaac","Greece",GR,39.616477,21.34199,Active
+NULAK,"Lake Tessie Cargo Port","Lake Tessie","Niue",NU,-18.853487,-167.91465,Active
+MXOCO,"Port of O'Connellville","O'Connellville","Mexico",MX,21.220103,-102.469318,Active
+SISOU,"Port of South Earlton","South Earlton","Slovenia",SI,46.385714,13.434496,Active
+ILJEW,"Jewellland Container Terminal","Jewellland","Israel",IL,31.54188,34.539141,Active
+CHNEW,"New Moriah Sea Port","New Moriah","Switzerland",CH,45.281774,6.103439,Active
+CXMCG,"Port of McGlynnfort","McGlynnfort","Christmas Island",CX,-9.281336,106.524143,Active
+CKWES,"West Jessica Deepwater Port","West Jessica","Cook Islands",CK,-21.630818,-158.894084,Active
+BYROS,"Roseshire Container Terminal","Roseshire","Belarus",BY,54.920109,27.214545,Active
+MKRUN,"Runolfssonbury Maritime Center","Runolfssonbury","North Macedonia",MK,40.686727,22.64885,Active
+JPSOU,"Port of South Fredview","South Fredview","Japan",JP,34.562145,137.100448,Active
+TTLAK,"Port of Lake Alekton","Lake Alekton","Trinidad and Tobago",TT,10.674744,-60.873162,Active
+SCMAR,"Port of Marleehaven","Marleehaven","Seychelles",SC,-5.020699,55.920808,Active
+SLWEI,"Port of Weissnatfort","Weissnatfort","Sierra Leone",SL,9.113805,-13.049405,Active
+KILEL,"Lelandville Terminal","Lelandville","Kiribati",KI,-0.277271,171.439474,Active
+IRPOR,"Port Diego Terminal","Port Diego","Iran",IR,33.360494,54.038241,Active
+KMNOR,"Port of North Madie","North Madie","Comoros",KM,-12.845394,44.967306,Active
+AEGER,"Port of Gerdaview","Gerdaview","United Arab Emirates",AE,23.641959,52.737388,Active
+KGJOH,"Port of Johannashire","Johannashire","Kyrgyzstan",KG,40.903448,74.897229,Active
+KPKEI,"Port of Keiraville","Keiraville","North Korea",KP,41.812759,128.466226,Active
+CWEAS,"Port of East Lionelville","East Lionelville","Curaçao",CW,12.017025,-67.624421,Active
+GTWES,"Port of West Alvah","West Alvah","Guatemala",GT,17.452316,-88.260472,Active
+CVKUT,"Port of Kutchfurt","Kutchfurt","Cabo Verde",CV,16.494911,-23.34952,Active
+ETEAS,"East Domenicabury Maritime Center","East Domenicabury","Ethiopia",ET,7.212644,36.13707,Active
+DJSOU,"South Barney Cargo Port","South Barney","Djibouti",DJ,10.550424,44.005962,Active
+MTSOU,"Port of South Lorenzo","South Lorenzo","Malta",MT,35.400043,14.838437,Active
+ATLAK,"Port of Lake Amelieshire","Lake Amelieshire","Austria",AT,45.415404,15.00793,Active
+JPPOR,"Port of Port Gardner","Port Gardner","Japan",JP,34.035832,138.136511,Active
+JMEAS,"Port of East Donnellmouth","East Donnellmouth","Jamaica",JM,19.901133,-76.240397,Active
+ESLAK,"Port of Lake Halle","Lake Halle","Spain",ES,41.00298,-3.413576,Active
+UZBUC,"Buckridgebury Terminal","Buckridgebury","Uzbekistan",UZ,39.224513,62.261734,Active
+PASOU,"South Virginiaborough Sea Port","South Virginiaborough","Panama",PA,9.542749,-79.831372,Active
+MUNOR,"North Mafaldashire Maritime Center","North Mafaldashire","Mauritius",MU,-18.803,55.8989,Active
+FJNEW,"Port of New Amelyberg","New Amelyberg","Fiji",FJ,-19.418506,179.615682,Active
+MSLAK,"Port of Lake Tonyshire","Lake Tonyshire","Montserrat",MS,18.016222,-62.451703,Active
+CHETT,"Port of Ettieborough","Ettieborough","Switzerland",CH,48.721598,6.114358,Active
+CUWIE,"Port of Wiegandbury","Wiegandbury","Cuba",CU,21.123942,-81.331823,Active
+BQLAK,"Lake Alexanderfort Cargo Port","Lake Alexanderfort","Caribbean Netherlands",BQ,13.077481,-66.551117,Active
+AZNOR,"Port of North Marshallmouth","North Marshallmouth","Azerbaijan",AZ,40.255547,48.847956,Active
+GUSMI,"Port of Smithborough","Smithborough","Guam",GU,11.829118,144.035798,Active
+BVNOR,"Port of North Sydni","North Sydni","Bouvet Island",BV,-55.655749,2.008628,Active
+SYLAK,"Lake Jacklyn Cargo Port","Lake Jacklyn","Syria",SY,36.161628,36.299848,Active
+VEMAR,"Port of Margueritefort","Margueritefort","Venezuela",VE,6.911578,-65.71754,Active
+SSWES,"Port of Westborough","Westborough","South Sudan",SS,7.255024,29.039722,Active
+ZWLOW,"Port of Lowellville","Lowellville","Zimbabwe",ZW,-19.189934,30.748667,Active
+SXEAS,"Port of East Ladariushaven","East Ladariushaven","Sint Maarten",SX,16.089083,-62.053841,Active
+CWHAY,"Port of Hayesberg","Hayesberg","Curaçao",CW,12.313886,-68.490058,Active
+TMNEO,"Port of Neomastad","Neomastad","Turkmenistan",TM,38.674597,58.052141,Active
+IRSAT,"Satterfieldtown Sea Port","Satterfieldtown","Iran",IR,30.680932,54.774109,Active
+COLAK,"Port of Lake Demetriuschester","Lake Demetriuschester","Colombia",CO,4.423102,-73.545269,Active
+SKSOU,"South Aurore Harbor","South Aurore","Slovakia",SK,49.940346,18.301147,Active
+LYEAS,"East Adellside Maritime Center","East Adellside","Libya",LY,25.748022,18.300895,Active
+AQPOR,"Port of Port Gretabury","Port Gretabury","Antarctica",AQ,-91.942048,0.674768,Active
+ZMPOL,"Port of Pollichland","Pollichland","Zambia",ZM,-14.211145,31.087197,Active
+CWWES,"Port of West Alyceland","West Alyceland","Curaçao",CW,13.7476,-69.4363,Active
+TZBAR,"Port of Barrowsburgh","Barrowsburgh","Tanzania",TZ,-5.946513,36.101122,Active
+SZFLA,"Port of Flatleyland","Flatleyland","Eswatini",SZ,-25.830545,29.904743,Active
+MQEAS,"Port of East Hendersonport","East Hendersonport","Martinique",MQ,15.268749,-59.853419,Active
+RSWIL,"Port of Williamsonton","Williamsonton","Serbia",RS,43.403767,21.752546,Active
+AMEAS,"Port of East Cooper","East Cooper","Armenia",AM,41.932445,44.149477,Active
+BNNEW,"New Minervastad Sea Port","New Minervastad","Brunei",BN,5.572544,116.055977,Active
+MTHOW,"Port of Howeshire","Howeshire","Malta",MT,37.685537,13.737936,Active
+DJPOR,"Port of Port Alveramouth","Port Alveramouth","Djibouti",DJ,12.163602,41.966322,Active
+BBWES,"Port of West Deven","West Deven","Barbados",BB,14.149245,-58.167579,Active
+YTKEI,"Port of Keiraview","Keiraview","Mayotte",YT,-12.233947,44.952036,Active
+GHLAK,"Port of Lake Calliefort","Lake Calliefort","Ghana",GH,9.246138,-1.196161,Active
+GRHER,"Port of Hermanton","Hermanton","Greece",GR,37.930327,23.550885,Active
+UGPOR,"Port of Porterchester","Porterchester","Uganda",UG,2.175528,32.674951,Active
+THPOR,"Port of Port Nyasiaport","Port Nyasiaport","Thailand",TH,15.573641,99.884228,Active
+CALOR,"Port of Lorenmouth","Lorenmouth","Canada",CA,58.5713,-93.586625,Active
+AINOR,"North Calechester Cargo Port","North Calechester","Anguilla",AI,17.18285,-62.026987,Active
+TZEFF,"Effertzmouth Sea Port","Effertzmouth","Tanzania",TZ,-5.488906,36.380565,Active
+CKPOR,"Port of Port Calebshire","Port Calebshire","Cook Islands",CK,-21.371183,-159.321175,Active
+PNNEW,"Port of New Aniya","New Aniya","Pitcairn Islands",PN,-24.062304,-129.758449,Active
+LYHOP,"Hoppechester Harbor","Hoppechester","Libya",LY,25.029099,16.818951,Active
+JMWES,"West Martinafort Sea Port","West Martinafort","Jamaica",JM,19.671387,-75.876361,Active
+GEGOR,"Port of Gorczanytown","Gorczanytown","Georgia",GE,42.259542,44.07682,Active
+NFEAS,"Port of East Filiberto","East Filiberto","Norfolk Island",NF,-28.75864,166.364841,Active
+TVSAW,"Port of Sawaynfort","Sawaynfort","Tuvalu",TV,-9.149393,177.066704,Active
+VALAR,"Port of Larryhaven","Larryhaven","Vatican City",VA,43.210384,13.511226,Active
+TREMM,"Port of Emmerichstad","Emmerichstad","Turkey",TR,40.816899,36.085358,Active
+RULAK,"Port of Lake Bernita","Lake Bernita","Russia",RU,60.518383,99.93214,Active
+BJNOR,"Port of North Arielland","North Arielland","Benin",BJ,10.777131,2.023683,Active
+AELEG,"Port of Legroston","Legroston","United Arab Emirates",AE,25.992651,52.323205,Active
+ARPOR,"Port of Port Autumn","Port Autumn","Argentina",AR,-35.625551,-62.258591,Active
+GEROS,"Rosenbaumfort Terminal","Rosenbaumfort","Georgia",GE,40.598268,42.301822,Active
+SIKRY,"Port of Krystalbury","Krystalbury","Slovenia",SI,44.181679,15.270136,Active
+NERAF,"Port of Rafaelport","Rafaelport","Niger",NE,16.27677,8.508826,Active
+PFGAE,"Gaetanofort Terminal","Gaetanofort","French Polynesia",PF,-18.614539,-147.559787,Active
+GFROG,"Rogahnton Maritime Center","Rogahnton","French Guiana",GF,3.208115,-51.667122,Active
+MFHAN,"Port of Hanefort","Hanefort","Saint Martin",MF,19.853774,-62.276758,Active
+TOBLO,"Port of Blockside","Blockside","Tonga",TO,-21.147082,-176.181858,Active
+TFAMO,"Port of Amosmouth","Amosmouth","French Southern and Antarctic Lands",TF,-47.708976,67.953003,Active
+PRHAM,"Hammesfort Sea Port","Hammesfort","Puerto Rico",PR,16.984345,-66.258729,Active
+OMNOR,"North Danielleshire Deepwater Port","North Danielleshire","Oman",OM,21.090448,55.704101,Active
+KZCHA,"Port of Charlieshire","Charlieshire","Kazakhstan",KZ,49.237774,66.834365,Active
+HMEAS,"East Flaviefort Terminal","East Flaviefort","Heard Island and McDonald Islands",HM,-52.362084,72.408346,Active
+FKKIL,"Port of Kilbackfort","Kilbackfort","Falkland Islands",FK,-50.409453,-60.147438,Active
+CCWIL,"Port of Wilkinsonside","Wilkinsonside","Cocos (Keeling) Islands",CC,-10.866513,96.06661,Active
+NFBAR,"Port of Bartellland","Bartellland","Norfolk Island",NF,-29.695354,168.444435,Active
+AGEAS,"Port of East Emmy","East Emmy","Antigua and Barbuda",AG,15.084168,-62.519845,Active
+UGSOU,"South Daishatown Container Terminal","South Daishatown","Uganda",UG,2.817145,30.029355,Active
+CAHER,"Port of Herminiaton","Herminiaton","Canada",CA,59.289354,-93.096703,Active
+CHSOU,"Port of South Sethport","South Sethport","Switzerland",CH,47.793259,8.417126,Active
+AWMAF,"Mafaldaborough Deepwater Port","Mafaldaborough","Aruba",AW,11.461876,-69.006649,Active
+IEKRA,"Port of Kraigton","Kraigton","Ireland",IE,52.082885,-6.234888,Active
+BEPOR,"Port Gwen Harbor","Port Gwen","Belgium",BE,50.781264,3.444725,Active
+KPTHA,"Port of Thaddeusshire","Thaddeusshire","North Korea",KP,39.741417,128.348461,Active
+MZFRE,"Port of Freedaview","Freedaview","Mozambique",MZ,-20.229051,34.942569,Active
+NUKHA,"Port of Khalidberg","Khalidberg","Niue",NU,-17.894666,-169.083692,Active
+PSPOR,"Port Deshawn Harbor","Port Deshawn","Palestine",PS,32.993273,34.253822,Active
+TJLAK,"Lake Robbhaven Sea Port","Lake Robbhaven","Tajikistan",TJ,39.602328,70.945502,Active
+TFNOR,"Port of North Janice","North Janice","French Southern and Antarctic Lands",TF,-49.864474,67.302715,Active
+NLEAS,"Port of East Crystel","East Crystel","Netherlands",NL,51.371331,6.456373,Active
+VUWES,"West Sadye Container Terminal","West Sadye","Vanuatu",VU,-17.605255,168.305776,Active
+GLHOL,"Port of Hollieton","Hollieton","Greenland",GL,72.418185,-41.152963,Active
+PRPOR,"Port Margaretta Maritime Center","Port Margaretta","Puerto Rico",PR,19.643181,-68.088373,Active
+ASWES,"Port of West Joanybury","West Joanybury","American Samoa",AS,-16.076745,-168.101628,Active
+YENOR,"Port of North Reecetown","North Reecetown","Yemen",YE,16.021252,46.049713,Active
+BBSPI,"Spinkaview Cargo Port","Spinkaview","Barbados",BB,14.897192,-61.406836,Active
+GBLAK,"Port of Lake Henry","Lake Henry","United Kingdom",GB,53.230442,-1.620119,Active
+BTSOU,"Port of South Sandrine","South Sandrine","Bhutan",BT,27.616822,91.381987,Active
+PFSMI,"Port of Smithtown","Smithtown","French Polynesia",PF,-17.645784,-150.104352,Active
+PKNOR,"Port of North Jermey","North Jermey","Pakistan",PK,30.102348,69.301322,Active
+INRAH,"Rahulside Terminal","Rahulside","India",IN,18.578515,77.539802,Active
+GNJAY,"Port of Jaynemouth","Jaynemouth","Guinea",GN,11.847166,-11.168366,Active
+KZPOR,"Port of Port Vito","Port Vito","Kazakhstan",KZ,49.026187,64.980098,Active
+HTBRA,"Port of Bransonport","Bransonport","Haiti",HT,17.245408,-72.417875,Active
+CGDOY,"Port of Doyletown","Doyletown","Congo",CG,-1.498133,14.497598,Active
+SYTEL,"Tellyville Cargo Port","Tellyville","Syria",SY,35.246696,37.109081,Active
+CHFRI,"Port of Fritschshire","Fritschshire","Switzerland",CH,47.517301,8.670283,Active
+CRRAU,"Port of Raubury","Raubury","Costa Rica",CR,9.751084,-82.234795,Active
+BGBAU,"Port of Baumbachfurt","Baumbachfurt","Bulgaria",BG,42.515421,24.869185,Active
+TKDON,"Port of Donnellyshire","Donnellyshire","Tokelau",TK,-9.133811,-170.879253,Active
+MUNEW,"Port of New Emmanuel","New Emmanuel","Mauritius",MU,-21.782286,58.399228,Active
+MSOFE,"Port of Ofeliaview","Ofeliaview","Montserrat",MS,18.333211,-63.052603,Active
+MNEAS,"Port of East Mellieshire","East Mellieshire","Mongolia",MN,45.799176,103.39272,Active
+MZIGN,"Port of Ignatiusview","Ignatiusview","Mozambique",MZ,-19.167468,35.980965,Active
+DMNEW,"Port of New Winifredchester","New Winifredchester","Dominica",DM,17.219538,-60.271191,Active
+VNNOR,"North Josephine Deepwater Port","North Josephine","Vietnam",VN,14.668519,106.434742,Active
+GRWIN,"Winnifredchester Container Terminal","Winnifredchester","Greece",GR,37.050863,23.038096,Active
+LVLEU,"Port of Leuschkeshire","Leuschkeshire","Latvia",LV,56.461656,23.54993,Active
+CCVAN,"Port of Vanessaport","Vanessaport","Cocos (Keeling) Islands",CC,-14.063987,96.276408,Active
+SXNOR,"Port of North Blancastad","North Blancastad","Sint Maarten",SX,17.843311,-63.735256,Active
+JMKEN,"Port of Kenmouth","Kenmouth","Jamaica",JM,16.933467,-78.598566,Active
+HUNEW,"Port of New Shanonborough","New Shanonborough","Hungary",HU,47.865912,18.28417,Active
+FILAK,"Port of Lake Wendymouth","Lake Wendymouth","Finland",FI,64.515182,27.507793,Active
+MWWES,"Port of West Audrey","West Audrey","Malawi",MW,-14.429846,33.413451,Active
+LRPOR,"Port of Port Holden","Port Holden","Liberia",LR,4.87737,-9.995827,Active
+LANOR,"Port of North Adrianamouth","North Adrianamouth","Laos",LA,18.969787,105.840354,Active
+MWLIN,"Port of Lindmouth","Lindmouth","Malawi",MW,-14.859612,34.101952,Active
+SZSHA,"Port of Shadville","Shadville","Eswatini",SZ,-27.423522,29.587256,Active
+EGMCC,"Port of McClurebury","McClurebury","Egypt",EG,25.081475,31.644828,Active
+CYRUS,"Port of Russelshire","Russelshire","Cyprus",CY,36.743986,32.763347,Active
+STASA,"Asaport Container Terminal","Asaport","São Tomé and Príncipe",ST,1.970406,5.119425,Active
+GAWIS,"Port of Wisokyland","Wisokyland","Gabon",GA,-1.953432,12.780329,Active
+MFJOH,"Port of Johnsonfurt","Johnsonfurt","Saint Martin",MF,19.714608,-63.648222,Active
+BHLUE,"Port of Lueilwitzhaven","Lueilwitzhaven","Bahrain",BH,27.266732,49.672197,Active
+MFHUL,"Port of Huldaburgh","Huldaburgh","Saint Martin",MF,19.831047,-62.350398,Active
+KPTOR,"Port of Torpborough","Torpborough","North Korea",KP,39.797144,125.528893,Active
+LKNOR,"Port of North Tabitha","North Tabitha","Sri Lanka",LK,7.317827,82.56534,Active
+ASNOR,"Port of North Major","North Major","American Samoa",AS,-14.456174,-169.15899,Active
+TOSOU,"Port of South Jessie","South Jessie","Tonga",TO,-20.57121,-175.494578,Active
+BINOR,"Port of North Marlen","North Marlen","Burundi",BI,-5.470089,28.830948,Active
+SHWES,"Port of West Dianaville","West Dianaville","Saint Helena, Ascension and Tristan da Cunha",SH,-17.100752,-7.097506,Active
+LUNEW,"Port of New Idaland","New Idaland","Luxembourg",LU,48.907793,8.140777,Active
+SMWAT,"Port of Watersside","Watersside","San Marino",SM,42.958943,12.857753,Active
+JOPOR,"Port of Port Lina","Port Lina","Jordan",JO,30.589654,35.126719,Active
+RUSOU,"Port of South Darwinland","South Darwinland","Russia",RU,61.05556,100.654629,Active
+GQWES,"Port of West Aurore","West Aurore","Equatorial Guinea",GQ,3.059081,9.55402,Active
+MHNOR,"Port of North Assuntaview","North Assuntaview","Marshall Islands",MH,10.227381,168.219779,Active
+IOISA,"Isabellberg Cargo Port","Isabellberg","British Indian Ocean Territory",IO,-6.701257,71.48703,Active
+CKZOR,"Port of Zorafurt","Zorafurt","Cook Islands",CK,-21.82436,-161.621121,Active
+FONOR,"North Jovaniside Deepwater Port","North Jovaniside","Faroe Islands",FO,63.076551,-5.134686,Active
+PKDIE,"Port of Dietrichburgh","Dietrichburgh","Pakistan",PK,30.870071,69.860498,Active
+NRNIC,"Port of Nicolettefurt","Nicolettefurt","Nauru",NR,-1.584044,166.2464,Active
+JOSOU,"Port of South Connie","South Connie","Jordan",JO,32.302992,36.008277,Active
+GMMIL,"Millerland Deepwater Port","Millerland","Gambia",GM,13.933301,-17.707255,Active
+ZWWES,"Port of West Keaganstad","West Keaganstad","Zimbabwe",ZW,-20.311827,28.407603,Active
+CALAK,"Port of Lake Joaquin","Lake Joaquin","Canada",CA,58.726612,-96.665715,Active
+NZWES,"Port of West Reymundo","West Reymundo","New Zealand",NZ,-41.680655,174.74901,Active
+KRJUL,"Port of Juliemouth","Juliemouth","South Korea",KR,35.08225,126.928269,Active
+JMPOR,"Port Marianoside Harbor","Port Marianoside","Jamaica",JM,19.710286,-77.284316,Active
+MFPOR,"Port of Port Aliyaton","Port Aliyaton","Saint Martin",MF,16.943582,-63.551756,Active
+UGLAK,"Lake Fatima Terminal","Lake Fatima","Uganda",UG,-0.714767,30.928551,Active
+DKGRA,"Grahamhaven Harbor","Grahamhaven","Denmark",DK,56.407464,11.551598,Active
+UGMAC,"Port of Macejkovicmouth","Macejkovicmouth","Uganda",UG,-0.261293,32.870384,Active
+HKNEW,"Port of New Heidiport","New Heidiport","Hong Kong",HK,22.644745,112.503393,Active
+WSPOR,"Port Demond Maritime Center","Port Demond","Samoa",WS,-12.17019,-173.1406,Active
+TKHEG,"Port of Hegmannport","Hegmannport","Tokelau",TK,-7.295062,-172.634889,Active
+ROFRI,"Port of Friedrichview","Friedrichview","Romania",RO,47.630078,23.240003,Active
+UAWES,"Port of West Brendonborough","West Brendonborough","Ukraine",UA,50.111435,33.248411,Active
+UABRO,"Brockstad Sea Port","Brockstad","Ukraine",UA,48.943076,31.967276,Active
+AOJON,"Port of Jonathonville","Jonathonville","Angola",AO,-11.117743,17.489068,Active
+BTNOR,"Port of North Kyla","North Kyla","Bhutan",BT,28.089207,91.097554,Active
+USSTR,"Port of Stromanview","Stromanview","United States",US,36.821267,-97.428403,Active
+KPCHA,"Port of Chadrickmouth","Chadrickmouth","North Korea",KP,38.705314,128.124519,Active
+NGARN,"Port of Arneside","Arneside","Nigeria",NG,11.397531,8.288765,Active
+KREAS,"Port of East Darianton","East Darianton","South Korea",KR,37.053981,128.384771,Active
+THPOL,"Port of Pollichview","Pollichview","Thailand",TH,15.265263,101.744309,Active
+GRMAR,"Marcusville Maritime Center","Marcusville","Greece",GR,37.9612,20.173892,Active
+MFLEM,"Port of Lemkeburgh","Lemkeburgh","Saint Martin",MF,19.9937,-62.353904,Active
+DJNOR,"North Deangelo Maritime Center","North Deangelo","Djibouti",DJ,13.321072,43.948774,Active
+UGMCL,"Port of McLaughlinberg","McLaughlinberg","Uganda",UG,1.17145,30.482898,Active
+BNJEA,"Jeanettefort Maritime Center","Jeanettefort","Brunei",BN,6.268743,115.684844,Active
+GUWES,"West Watsonville Container Terminal","West Watsonville","Guam",GU,14.541389,145.922478,Active
+ZWHAL,"Port of Haleyland","Haleyland","Zimbabwe",ZW,-18.135092,31.649489,Active
+ALGOO,"Port of Goodwinton","Goodwinton","Albania",AL,41.967255,19.809637,Active
+CCSOU,"Port of South Bereniceshire","South Bereniceshire","Cocos (Keeling) Islands",CC,-13.831187,95.935947,Active
+PHPOR,"Port Santino Harbor","Port Santino","Philippines",PH,12.579319,121.792793,Active
+MSHOW,"Port of Howellstad","Howellstad","Montserrat",MS,16.109448,-62.120903,Active
+BILAK,"Lake Alfredo Cargo Port","Lake Alfredo","Burundi",BI,-5.127874,29.859284,Active
+VABAR,"Port of Bartellshire","Bartellshire","Vatican City",VA,42.161872,13.959992,Active
+HKLAK,"Lake Maverickburgh Deepwater Port","Lake Maverickburgh","Hong Kong",HK,23.333795,112.381165,Active
+CCMAR,"Port of Marvinfurt","Marvinfurt","Cocos (Keeling) Islands",CC,-11.170397,98.594442,Active
+SOKIA,"Kianatown Sea Port","Kianatown","Somalia",SO,10.406092,47.612748,Active
+BGHUG,"Hughfort Maritime Center","Hughfort","Bulgaria",BG,41.057695,25.818772,Active
+NGNOR,"North Kali Maritime Center","North Kali","Nigeria",NG,8.735547,7.825663,Active
+MGKOZ,"Port of Kozeyside","Kozeyside","Madagascar",MG,-20.517404,47.679775,Active
+RWLIL,"Port of Lillamouth","Lillamouth","Rwanda",RW,-0.46623,30.172219,Active
+MZLAK,"Port of Lake Amparo","Lake Amparo","Mozambique",MZ,-19.176698,36.012363,Active
+DZMCC,"Port of McClureport","McClureport","Algeria",DZ,29.57525,3.566732,Active
+MASCH,"Port of Schillermouth","Schillermouth","Morocco",MA,32.939842,-6.153224,Active
+EHJAY,"Port of Jaydaton","Jaydaton","Western Sahara",EH,24.830988,-11.288722,Active
+KNNOR,"Port of North Kallieshire","North Kallieshire","Saint Kitts and Nevis",KN,15.59981,-61.648753,Active
+NRKEN,"Kennyville Deepwater Port","Kennyville","Nauru",NR,-1.329028,166.196726,Active
+CXPIN,"Port of Pinkiestad","Pinkiestad","Christmas Island",CX,-8.696372,106.331512,Active
+AWEAS,"Port of East Isactown","East Isactown","Aruba",AW,12.939045,-71.946136,Active
+BAGRA,"Port of Gradyhaven","Gradyhaven","Bosnia and Herzegovina",BA,42.706914,16.14894,Active
+SISCH,"Port of Schmelershire","Schmelershire","Slovenia",SI,47.880867,15.078475,Active
+GQALA,"Port of Alaynashire","Alaynashire","Equatorial Guinea",GQ,3.699299,8.638488,Active
+TJURI,"Port of Uriahport","Uriahport","Tajikistan",TJ,37.825102,69.849775,Active
+SDBAR,"Bartellchester Sea Port","Bartellchester","Sudan",SD,16.466351,31.34829,Active
+LCMOR,"Port of Morissetteshire","Morissetteshire","Saint Lucia",LC,13.758361,-62.248069,Active
+SRNOR,"Port of North Gaetano","North Gaetano","Suriname",SR,4.736909,-56.167267,Active
+DJBUF,"Port of Bufordbury","Bufordbury","Djibouti",DJ,13.12719,42.844507,Active
+HTKAU,"Kautzerburgh Deepwater Port","Kautzerburgh","Haiti",HT,18.021124,-71.601431,Active
+KHMAD,"Port of Maddisonfurt","Maddisonfurt","Cambodia",KH,11.293187,106.046544,Active
+LIMAY,"Mayershire Maritime Center","Mayershire","Liechtenstein",LI,47.02703,10.777812,Active
+NPWES,"Port of West Rudolphchester","West Rudolphchester","Nepal",NP,26.617164,85.847244,Active
+VCNOR,"Port of North Jennings","North Jennings","Saint Vincent and the Grenadines",VC,13.755445,-61.475949,Active
+CNEAS,"Port of East Jodyville","East Jodyville","China",CN,33.73049,106.017454,Active
+TMNEW,"Port of New Mireyaburgh","New Mireyaburgh","Turkmenistan",TM,41.387256,60.089396,Active
+JPMUR,"Muraziktown Maritime Center","Muraziktown","Japan",JP,37.107952,137.687257,Active
+GMANG,"Port of Angelofurt","Angelofurt","Gambia",GM,15.025626,-17.558893,Active
+KGTRE,"Tressabury Terminal","Tressabury","Kyrgyzstan",KG,39.514273,74.228404,Active
+BVNIC,"Port of Nickolasland","Nickolasland","Bouvet Island",BV,-55.287409,3.739565,Active
+BQWES,"Port of West Marshallside","West Marshallside","Caribbean Netherlands",BQ,11.848019,-67.457645,Active
+CLSOU,"Port of South Luechester","South Luechester","Chile",CL,-30.086397,-72.557873,Active
+JMFAY,"Port of Fayhaven","Fayhaven","Jamaica",JM,17.801699,-76.03611,Active
+PTLAK,"Port of Lake Jackeline","Lake Jackeline","Portugal",PT,40.344504,-8.832296,Active
+SHEAS,"Port of East Matteo","East Matteo","Saint Helena, Ascension and Tristan da Cunha",SH,-17.809936,-6.970566,Active
+MWALT,"Port of Altheaborough","Altheaborough","Malawi",MW,-13.263944,33.263447,Active
+UYSOU,"Port of South Maye","South Maye","Uruguay",UY,-34.274116,-54.519017,Active
+BGGRA,"Port of Gradybury","Gradybury","Bulgaria",BG,43.516749,26.02095,Active
+YTADA,"Port of Adalineshire","Adalineshire","Mayotte",YT,-11.235501,46.409939,Active
+CRPOR,"Port of Port Arvid","Port Arvid","Costa Rica",CR,10.691814,-83.542231,Active
+NANEW,"New Isabellafurt Maritime Center","New Isabellafurt","Namibia",NA,-22.560374,16.559205,Active
+ERMOE,"Port of Moenland","Moenland","Eritrea",ER,15.121196,40.040394,Active
+PWSOU,"Port of South Carlosborough","South Carlosborough","Palau",PW,7.289056,132.843277,Active
+SHANG,"Angustown Maritime Center","Angustown","Saint Helena, Ascension and Tristan da Cunha",SH,-17.151134,-4.533228,Active
+SICAD,"Cadestad Maritime Center","Cadestad","Slovenia",SI,45.59789,16.674126,Active
+MTNOR,"Port of North Josianne","North Josianne","Malta",MT,36.99484,13.579735,Active
+MWFUN,"Port of Funkshire","Funkshire","Malawi",MW,-14.577915,33.836629,Active
+WSCRY,"Port of Crystelchester","Crystelchester","Samoa",WS,-13.257141,-173.365708,Active
+PHLEH,"Port of Lehnerside","Lehnerside","Philippines",PH,12.858298,120.695566,Active
+MFWES,"Port of West Mariam","West Mariam","Saint Martin",MF,18.643696,-62.016208,Active
+MFSCH,"Schultzburgh Harbor","Schultzburgh","Saint Martin",MF,19.286974,-61.129589,Active
+PYEAS,"Port of East Shawnafort","East Shawnafort","Paraguay",PY,-24.025605,-57.989674,Active
+GQNOR,"Port of North Hazlechester","North Hazlechester","Equatorial Guinea",GQ,3.816619,11.470348,Active
+BINEW,"Port of New Everettport","New Everettport","Burundi",BI,-1.507549,28.680814,Active
+LKNEW,"Port of New Breanaton","New Breanaton","Sri Lanka",LK,5.173409,82.119817,Active
+JOWES,"Port of West Deronmouth","West Deronmouth","Jordan",JO,29.295631,34.740034,Active
+IOWES,"Port of West Merle","West Merle","British Indian Ocean Territory",IO,-4.887736,72.882321,Active
+LTPOR,"Port of Port Alfredoland","Port Alfredoland","Lithuania",LT,54.466349,22.999891,Active
+GLGAY,"Gaylordburgh Container Terminal","Gaylordburgh","Greenland",GL,72.290311,-38.209336,Active
+MKANG,"Port of Angelahaven","Angelahaven","North Macedonia",MK,40.545912,20.205798,Active
+NUSER,"Serenashire Deepwater Port","Serenashire","Niue",NU,-17.734662,-168.252919,Active
+COELE,"Elenorborough Maritime Center","Elenorborough","Colombia",CO,2.519357,-73.695807,Active
+FOSOU,"Port of South Londonland","South Londonland","Faroe Islands",FO,62.330716,-8.669208,Active
+BFSOU,"Port of South Irwinshire","South Irwinshire","Burkina Faso",BF,12.257019,-2.364317,Active
+LVSCH,"Schroederberg Cargo Port","Schroederberg","Latvia",LV,56.055657,23.703559,Active
+ARSCH,"Port of Schroederburgh","Schroederburgh","Argentina",AR,-35.35747,-63.610065,Active
+ZWKES,"Port of Kesslermouth","Kesslermouth","Zimbabwe",ZW,-21.611848,29.40976,Active
+TZPOR,"Port of Port Mustafa","Port Mustafa","Tanzania",TZ,-4.503846,35.011674,Active
+KRNEW,"Port of New Liafort","New Liafort","South Korea",KR,35.102429,128.769426,Active
+ITMOR,"Morissettemouth Deepwater Port","Morissettemouth","Italy",IT,41.455989,14.200881,Active
+ESNEW,"Port of New Darrenfort","New Darrenfort","Spain",ES,40.620645,-2.737416,Active
+CLNOR,"North Boborough Container Terminal","North Boborough","Chile",CL,-29.14532,-72.614646,Active
+THLAK,"Lake Alphonsoside Deepwater Port","Lake Alphonsoside","Thailand",TH,15.751834,101.740509,Active
+CALEU,"Port of Leuschkebury","Leuschkebury","Canada",CA,59.927027,-94.1557,Active
+RSLAK,"Lake Claude Maritime Center","Lake Claude","Serbia",RS,44.114292,20.968337,Active
+LVNOR,"Port of North Hubert","North Hubert","Latvia",LV,57.540685,25.385829,Active
+JOEAS,"Port of East Mattiemouth","East Mattiemouth","Jordan",JO,29.696236,34.447513,Active
+JMSCH,"Port of Schowalterburgh","Schowalterburgh","Jamaica",JM,17.563697,-78.759874,Active
+BFGRE,"Port of Greenholtbury","Greenholtbury","Burkina Faso",BF,14.921997,-3.667138,Active
+MNDAU,"Daughertyside Terminal","Daughertyside","Mongolia",MN,45.220645,105.815385,Active
+CGPOR,"Port Kennith Harbor","Port Kennith","Congo",CG,0.146517,13.328656,Active
+MANEW,"Port of New Armandhaven","New Armandhaven","Morocco",MA,32.989603,-4.045154,Active
+LRMAL,"Port of Malindashire","Malindashire","Liberia",LR,7.996517,-8.935701,Active
+CWDUB,"DuBuquemouth Sea Port","DuBuquemouth","Curaçao",CW,10.422462,-70.287024,Active
+CCNEW,"Port of New Jermaineton","New Jermaineton","Cocos (Keeling) Islands",CC,-10.445789,98.4256,Active
+PRNEW,"New Bryce Harbor","New Bryce","Puerto Rico",PR,17.76328,-66.367705,Active
+BHNOR,"Port of North Eleanoreland","North Eleanoreland","Bahrain",BH,27.580572,49.770868,Active
+FJULL,"Ullrichshire Deepwater Port","Ullrichshire","Fiji",FJ,-19.614473,177.208782,Active
+SZNEW,"Port of New Gage","New Gage","Eswatini",SZ,-27.822223,32.41896,Active
+IMNEW,"Port of New Natashaport","New Natashaport","Isle of Man",IM,55.640114,-5.059026,Active
+LTSPI,"Port of Spinkastad","Spinkastad","Lithuania",LT,56.424884,24.850346,Active
+VUJEA,"Port of Jeanneville","Jeanneville","Vanuatu",VU,-16.623592,165.175075,Active
+CZFAR,"Port of Farrellfort","Farrellfort","Czechia",CZ,47.792356,17.238452,Active
+GLTER,"Port of Terryborough","Terryborough","Greenland",GL,70.530687,-41.18145,Active
+AQMON,"Montanaville Harbor","Montanaville","Antarctica",AQ,-91.625199,1.072264,Active
+SNNOR,"North Kameronbury Terminal","North Kameronbury","Senegal",SN,12.220589,-15.233811,Active
+BGNOR,"Port of North Nonatown","North Nonatown","Bulgaria",BG,41.84665,23.799249,Active
+TVLIB,"Port of Libbiemouth","Libbiemouth","Tuvalu",TV,-8.528907,179.5659,Active
+HTADA,"Adamsmouth Cargo Port","Adamsmouth","Haiti",HT,20.632084,-72.537191,Active
+KMJOC,"Port of Jocelynhaven","Jocelynhaven","Comoros",KM,-12.104843,45.522302,Active
+IONEW,"Port of New Ramonmouth","New Ramonmouth","British Indian Ocean Territory",IO,-6.722969,69.976381,Active
+GWWES,"Port of West Karelle","West Karelle","Guinea-Bissau",GW,12.834085,-14.315628,Active
+SSPOR,"Port Velda Container Terminal","Port Velda","South Sudan",SS,6.898822,30.964506,Active
+JPCON,"Port of Connellybury","Connellybury","Japan",JP,34.557699,137.797298,Active
+MGLAN,"Port of Langstad","Langstad","Madagascar",MG,-20.069567,45.085547,Active
+TRFIS,"Port of Fisherland","Fisherland","Turkey",TR,38.821505,35.575292,Active
+BANEW,"Port of New Shyanne","New Shyanne","Bosnia and Herzegovina",BA,43.196883,16.692348,Active
+WSPRE,"Preciousview Harbor","Preciousview","Samoa",WS,-12.798522,-170.421126,Active
+ZWLAK,"Port of Lake Michelle","Lake Michelle","Zimbabwe",ZW,-20.23807,28.413519,Active
+JOLAK,"Port of Lake Emmaleehaven","Lake Emmaleehaven","Jordan",JO,29.397545,34.662732,Active
+MPLET,"Port of Lethamouth","Lethamouth","Northern Mariana Islands",MP,14.788657,147.110469,Active
+LBWES,"Port of West Nonaburgh","West Nonaburgh","Lebanon",LB,32.258744,34.906799,Active
+NZMIL,"Port of Millsstad","Millsstad","New Zealand",NZ,-40.124141,172.076844,Active
+ZWBRY,"Bryanatown Harbor","Bryanatown","Zimbabwe",ZW,-18.491083,29.543442,Active
+BLJER,"Port of Jermaineborough","Jermaineborough","Saint Barthélemy",BL,20.38586,-63.870023,Active
+BJEAS,"Port of East Jane","East Jane","Benin",BJ,11.121739,0.863781,Active
+MLNOR,"Port of North Jaren","North Jaren","Mali",ML,18.398008,-4.30278,Active
+TDSOU,"South Elsa Harbor","South Elsa","Chad",TD,16.666932,17.702514,Active
+AUMAF,"Port of Mafaldaport","Mafaldaport","Australia",AU,-26.605703,131.108256,Active
+PWWES,"Port of West Nasirbury","West Nasirbury","Palau",PW,8.392856,134.534102,Active
+GESOU,"South Bennettton Terminal","South Bennettton","Georgia",GE,42.625061,43.26374,Active
+KNHAL,"Port of Halvorsonview","Halvorsonview","Saint Kitts and Nevis",KN,18.992133,-62.617778,Active
+XKSPO,"Port of Sporerton","Sporerton","Kosovo",XK,41.627189,21.192763,Active
+AWNOR,"North Triston Terminal","North Triston","Aruba",AW,10.844187,-68.849688,Active
+CLPOR,"Port Zacharyfort Terminal","Port Zacharyfort","Chile",CL,-29.293305,-70.611545,Active
+TJEAS,"Port of East Eileen","East Eileen","Tajikistan",TJ,39.363329,72.561206,Active
+LINEW,"Port of New Tyra","New Tyra","Liechtenstein",LI,45.372036,8.390076,Active
+MKEAS,"East Allan Maritime Center","East Allan","North Macedonia",MK,41.658177,20.949215,Active
+MFHAG,"Port of Hagenesburgh","Hagenesburgh","Saint Martin",MF,16.659169,-61.638152,Active
+PRJAZ,"Jazmynmouth Container Terminal","Jazmynmouth","Puerto Rico",PR,19.74913,-66.582399,Active
+FMWES,"Port of West Johnathon","West Johnathon","Micronesia",FM,5.239045,157.810087,Active
+BDBAI,"Baileyberg Maritime Center","Baileyberg","Bangladesh",BD,24.220963,89.498129,Active
+GFNOR,"Port of North Jessikamouth","North Jessikamouth","French Guiana",GF,2.109902,-52.995208,Active
+GABAU,"Baumbachfort Sea Port","Baumbachfort","Gabon",GA,-2.756968,12.662518,Active
+NALAK,"Lake Demarco Maritime Center","Lake Demarco","Namibia",NA,-20.789383,18.242409,Active
+HMELA,"Port of Eladiofurt","Eladiofurt","Heard Island and McDonald Islands",HM,-52.458252,74.786368,Active
+PYTRO,"Port of Trompborough","Trompborough","Paraguay",PY,-24.376508,-56.187562,Active
+LALAK,"Port of Lake Margretville","Lake Margretville","Laos",LA,16.395546,105.689406,Active
+OMMEL,"Port of Mellieview","Mellieview","Oman",OM,22.962622,57.365947,Active
+GINEW,"Port of New Dakotaport","New Dakotaport","Gibraltar",GI,35.43918,-6.455656,Active
+OMRUS,"Port of Russelton","Russelton","Oman",OM,21.155996,56.716392,Active
+ARLIT,"Port of Littelhaven","Littelhaven","Argentina",AR,-32.310669,-65.283192,Active
+CANEW,"New Miaburgh Sea Port","New Miaburgh","Canada",CA,60.678462,-96.118959,Active
+GRSOU,"Port of South Kiaraland","South Kiaraland","Greece",GR,38.930705,20.013768,Active
+VGDAV,"Port of Davidchester","Davidchester","British Virgin Islands",VG,18.491158,-63.621813,Active
+USPOR,"Port of Port Clayberg","Port Clayberg","United States",US,37.495397,-96.029027,Active
+VISOU,"South Katelynn Sea Port","South Katelynn","United States Virgin Islands",VI,18.982204,-64.367132,Active
+VCNEW,"New Libbie Maritime Center","New Libbie","Saint Vincent and the Grenadines",VC,13.718467,-60.501011,Active
+BVPOR,"Port of Port Abbie","Port Abbie","Bouvet Island",BV,-52.689082,1.677584,Active
+SOSOU,"Port of South Madisen","South Madisen","Somalia",SO,8.147673,48.422124,Active
+UMKRI,"Port of Krisshire","Krisshire","United States Minor Outlying Islands",UM,18.20913,166.27421,Active
+JENOR,"Port of North Myahshire","North Myahshire","Jersey",JE,50.926179,-3.397183,Active
+SXWES,"Port of West Fausto","West Fausto","Sint Maarten",SX,18.998545,-64.700439,Active
+NOASH,"Ashleeside Cargo Port","Ashleeside","Norway",NO,61.961989,9.182702,Active
+GSMIL,"Port of Millerfurt","Millerfurt","South Georgia",GS,-55.086335,-35.894981,Active
+KEGUI,"Guidomouth Sea Port","Guidomouth","Kenya",KE,0.619962,38.226076,Active
+HNOKO,"O'Konburgh Cargo Port","O'Konburgh","Honduras",HN,16.051798,-88.017905,Active
+TCNOR,"Port of North Angela","North Angela","Turks and Caicos Islands",TC,22.322397,-73.330552,Active
+PANOR,"Port of North Arvillaport","North Arvillaport","Panama",PA,9.850242,-79.007081,Active
+KNHAR,"Port of Hartmannton","Hartmannton","Saint Kitts and Nevis",KN,15.592548,-61.126175,Active
+PMNOR,"Port of North Mollie","North Mollie","Saint Pierre and Miquelon",PM,46.937158,-55.666296,Active
+LBELN,"Port of Elnaborough","Elnaborough","Lebanon",LB,32.813569,34.164645,Active
+GQEST,"Port of Estefaniaville","Estefaniaville","Equatorial Guinea",GQ,0.520724,11.250709,Active
+IRWES,"West Patienceton Deepwater Port","West Patienceton","Iran",IR,30.715391,54.269682,Active
+LIKUH,"Kuhlmanside Sea Port","Kuhlmanside","Liechtenstein",LI,48.618637,9.839881,Active
+MXPAC,"Port of Pacochahaven","Pacochahaven","Mexico",MX,22.311176,-103.939752,Active
+CWNOR,"Port of North Hermannmouth","North Hermannmouth","Curaçao",CW,10.896008,-69.359492,Active
+TRLAK,"Port of Lake Eleanoreside","Lake Eleanoreside","Turkey",TR,40.962171,33.658843,Active
+ETKOC,"Port of Kochberg","Kochberg","Ethiopia",ET,6.102576,38.978947,Active
+SDPOR,"Port of Port Devon","Port Devon","Sudan",SD,15.86357,29.015679,Active
+TWPAG,"Pagacborough Cargo Port","Pagacborough","Taiwan",TW,25.106894,122.362527,Active
+GALEB,"Port of Lebsackville","Lebsackville","Gabon",GA,-1.123123,9.820256,Active
+GIPOR,"Port Pedroland Harbor","Port Pedroland","Gibraltar",GI,37.264068,-5.997084,Active
+MLEAS,"Port of East Dwightberg","East Dwightberg","Mali",ML,15.565992,-2.849378,Active
+AXLAK,"Port of Lake Gregoriamouth","Lake Gregoriamouth","Åland Islands",AX,58.575741,20.023314,Active
+BMJAS,"Port of Jaskolskibury","Jaskolskibury","Bermuda",BM,32.578939,-63.566703,Active
+DOHEL,"Port of Helenestad","Helenestad","Dominican Republic",DO,20.790939,-71.600891,Active
+TDEAS,"Port of East Pinkton","East Pinkton","Chad",TD,15.36645,18.554302,Active
+GLGLA,"Gladyceside Terminal","Gladyceside","Greenland",GL,72.535243,-40.206458,Active
+PSELS,"Port of Elsaberg","Elsaberg","Palestine",PS,32.082919,36.575509,Active
+SJWES,"West Raquel Harbor","West Raquel","Svalbard and Jan Mayen",SJ,78.738734,18.408417,Active
+BYNEW,"Port of New Brendenchester","New Brendenchester","Belarus",BY,51.010591,26.290926,Active
+HTSOU,"South Retaland Sea Port","South Retaland","Haiti",HT,18.536271,-73.977239,Active
+SSNOR,"North Floyfort Maritime Center","North Floyfort","South Sudan",SS,7.122633,28.522044,Active
+MGKAY,"Port of Kayleymouth","Kayleymouth","Madagascar",MG,-18.050268,45.404236,Active
+TZNEW,"Port of New Sheridanville","New Sheridanville","Tanzania",TZ,-4.013091,36.256622,Active
+TFJAM,"Port of Jamieton","Jamieton","French Southern and Antarctic Lands",TF,-49.982891,70.523293,Active
+CCPOR,"Port Victormouth Maritime Center","Port Victormouth","Cocos (Keeling) Islands",CC,-13.741627,98.074972,Active
+DMNOR,"Port of North Lloydview","North Lloydview","Dominica",DM,16.098821,-61.471518,Active
+PABED,"Port of Bednarstad","Bednarstad","Panama",PA,8.564941,-81.123347,Active
+BOSCH,"Port of Schambergerport","Schambergerport","Bolivia",BO,-16.551013,-64.939201,Active
+ILHES,"Port of Hesselton","Hesselton","Israel",IL,30.884875,34.018014,Active
+DMROW,"Roweberg Cargo Port","Roweberg","Dominica",DM,16.285611,-63.306384,Active
+EGTRA,"Port of Trantowside","Trantowside","Egypt",EG,27.458462,31.503714,Active
+NUJEN,"Jennyferville Maritime Center","Jennyferville","Niue",NU,-20.433848,-171.43859,Active
+GQBRE,"Port of Brennonland","Brennonland","Equatorial Guinea",GQ,2.853611,8.031038,Active
+BBBOE,"Port of Boehmmouth","Boehmmouth","Barbados",BB,14.416424,-59.204197,Active
+MXTOY,"Port of Toyfurt","Toyfurt","Mexico",MX,21.196856,-102.62002,Active
+MPPOR,"Port of Port Gilbert","Port Gilbert","Northern Mariana Islands",MP,14.465433,145.422712,Active
+BOLAK,"Port of Lake Naomieview","Lake Naomieview","Bolivia",BO,-15.898833,-64.436508,Active
+BITYS,"Tysonhaven Container Terminal","Tysonhaven","Burundi",BI,-4.633032,31.199315,Active
+KGPOR,"Port Devonte Deepwater Port","Port Devonte","Kyrgyzstan",KG,42.199137,76.082561,Active
+MGWES,"Port of West Stan","West Stan","Madagascar",MG,-19.043486,47.387108,Active
+WFNOR,"Port of North Mariamouth","North Mariamouth","Wallis and Futuna",WF,-12.04656,-176.496921,Active
+CWMCC,"Port of McClureberg","McClureberg","Curaçao",CW,13.646228,-67.458964,Active
+MOWEI,"Port of Weimannborough","Weimannborough","Macau",MO,21.078699,112.115255,Active
+BMNEW,"Port of New Hayleyland","New Hayleyland","Bermuda",BM,33.883189,-65.313657,Active
+TNKAT,"Port of Katelynnbury","Katelynnbury","Tunisia",TN,35.503884,9.137304,Active
+PNDAM,"Port of D'Amoreview","D'Amoreview","Pitcairn Islands",PN,-25.287443,-131.032698,Active
+GDBAU,"Baumbachton Deepwater Port","Baumbachton","Grenada",GD,12.604671,-59.892143,Active
+BJNEW,"Port of New Agustinafurt","New Agustinafurt","Benin",BJ,11.080089,1.849299,Active
+IMWES,"Port of West Lelabury","West Lelabury","Isle of Man",IM,52.296063,-3.621191,Active
+GRBRA,"Port of Bradystad","Bradystad","Greece",GR,40.795311,22.889524,Active
+AENOR,"Port of North Tomasshire","North Tomasshire","United Arab Emirates",AE,23.527041,52.736429,Active
+KHGUT,"Port of Gutkowskiview","Gutkowskiview","Cambodia",KH,12.314023,105.501653,Active
+MLVIV,"Port of Vivienmouth","Vivienmouth","Mali",ML,16.560699,-5.958173,Active
+SLWES,"West Jody Container Terminal","West Jody","Sierra Leone",SL,8.582655,-12.537683,Active
+VEEAS,"Port of East Amyville","East Amyville","Venezuela",VE,6.52443,-64.210929,Active
+KWTRE,"Port of Tremblayton","Tremblayton","Kuwait",KW,28.884134,44.905597,Active
+BSPOR,"Port of Port Theresemouth","Port Theresemouth","Bahamas",BS,24.578973,-76.946159,Active
+SBREI,"Port of Reillystad","Reillystad","Solomon Islands",SB,-8.155402,157.48518,Active
+GRNEW,"Port of New Caliview","New Caliview","Greece",GR,39.625696,20.583022,Active
+GISOU,"South Lonny Maritime Center","South Lonny","Gibraltar",GI,35.958337,-5.125442,Active
+GHEAS,"Port of East Abelardoview","East Abelardoview","Ghana",GH,7.865044,-0.9453,Active
+IOLAK,"Port of Lake Miguel","Lake Miguel","British Indian Ocean Territory",IO,-4.79429,70.046741,Active
+CMOLS,"Port of Olsonville","Olsonville","Cameroon",CM,4.547417,10.804658,Active
+GWBRA,"Port of Braunview","Braunview","Guinea-Bissau",GW,10.874501,-15.827354,Active
+PKMAR,"Port of Marksshire","Marksshire","Pakistan",PK,29.563305,70.213524,Active
+KWSOU,"Port of South Guyfort","South Guyfort","Kuwait",KW,28.758453,45.606162,Active
+AUEAS,"Port of East Terrillfort","East Terrillfort","Australia",AU,-25.576965,132.620543,Active
+MMNEW,"New Tristian Maritime Center","New Tristian","Myanmar",MM,20.684836,99.744466,Active
+MEMAU,"Port of Maudiemouth","Maudiemouth","Montenegro",ME,41.882011,18.357685,Active
+ILWES,"Port of West Willardfort","West Willardfort","Israel",IL,32.865438,36.261044,Active
+IELAK,"Lake Webster Cargo Port","Lake Webster","Ireland",IE,52.81557,-6.688532,Active
+PKBLA,"Port of Blandaport","Blandaport","Pakistan",PK,28.768966,71.442241,Active
+BGNEW,"Port of New Bettye","New Bettye","Bulgaria",BG,43.548276,26.73691,Active
+RWLAR,"Port of Larkinberg","Larkinberg","Rwanda",RW,-3.980852,28.713917,Active
+TWEAS,"Port of East Vladimir","East Vladimir","Taiwan",TW,23.397096,119.79336,Active
+JORAY,"Port of Raynorshire","Raynorshire","Jordan",JO,29.662898,35.789546,Active
+OMSIE,"Port of Sierrafurt","Sierrafurt","Oman",OM,21.148773,57.637654,Active
+DKEAS,"Port of East Hazel","East Hazel","Denmark",DK,54.257528,10.412979,Active
+MRHER,"Port of Herzogfurt","Herzogfurt","Mauritania",MR,20.677219,-10.586151,Active
+GFLYS,"Port of Lysanneburgh","Lysanneburgh","French Guiana",GF,3.023291,-54.734384,Active
+NFWES,"West Leonorport Harbor","West Leonorport","Norfolk Island",NF,-27.506019,168.079284,Active
+SVONA,"Port of Onaton","Onaton","El Salvador",SV,15.598879,-88.160412,Active
+IEWES,"Port of West Tyshawnhaven","West Tyshawnhaven","Ireland",IE,53.796752,-6.464094,Active
+SJTRO,"Trompville Terminal","Trompville","Svalbard and Jan Mayen",SJ,78.02572,21.694285,Active
+NONOR,"Port of North Chyna","North Chyna","Norway",NO,60.424959,8.818093,Active
+GHRAT,"Port of Rathport","Rathport","Ghana",GH,7.658441,-1.599291,Active
+NCJAN,"Janaetown Container Terminal","Janaetown","New Caledonia",NC,-21.722168,165.130641,Active
+GSNEW,"Port of New Jadaton","New Jadaton","South Georgia",GS,-56.023813,-38.407375,Active
+QAWES,"West Adonis Maritime Center","West Adonis","Qatar",QA,25.011302,51.877362,Active
+BISCH,"Port of Schillerstad","Schillerstad","Burundi",BI,-4.53618,30.029939,Active
+BBORL,"Port of Orlandfort","Orlandfort","Barbados",BB,11.771716,-58.35906,Active
+LRFEL,"Feliciafort Cargo Port","Feliciafort","Liberia",LR,6.350416,-8.964918,Active
+KHLAK,"Port of Lake Georgette","Lake Georgette","Cambodia",KH,14.809522,103.322386,Active
+PRNOR,"Port of North Cecileberg","North Cecileberg","Puerto Rico",PR,18.555559,-68.134982,Active
+CMEAS,"Port of East Yolanda","East Yolanda","Cameroon",CM,4.174342,12.107183,Active
+SGVID,"Port of Vidalmouth","Vidalmouth","Singapore",SG,1.051957,103.256353,Active
+BFSCH,"Port of Schoenburgh","Schoenburgh","Burkina Faso",BF,14.63973,-3.212791,Active
+ARKIR,"Port of Kirkshire","Kirkshire","Argentina",AR,-35.207964,-63.058944,Active
+FKWES,"West Vinnieville Cargo Port","West Vinnieville","Falkland Islands",FK,-50.693292,-57.806447,Active
+PNHIL,"Port of Hilpertburgh","Hilpertburgh","Pitcairn Islands",PN,-25.062645,-130.006326,Active
+NGCAR,"Port of Carolynefurt","Carolynefurt","Nigeria",NG,11.823542,9.415348,Active
+DKSOU,"Port of South Tiara","South Tiara","Denmark",DK,54.607848,9.562183,Active
+GWSOU,"South Marlee Harbor","South Marlee","Guinea-Bissau",GW,13.805268,-13.240468,Active
+PWELM,"Elmirafort Maritime Center","Elmirafort","Palau",PW,7.866495,133.626826,Active
+ASTRE,"Port of Treutelton","Treutelton","American Samoa",AS,-13.562236,-171.70622,Active
+GQEAS,"Port of East Noemychester","East Noemychester","Equatorial Guinea",GQ,3.888049,8.217819,Active
+BIKEN,"Kennaville Terminal","Kennaville","Burundi",BI,-4.331469,28.475056,Active
+PKLAK,"Port of Lake Santosburgh","Lake Santosburgh","Pakistan",PK,30.939681,71.534244,Active
+GIKAY,"Kayleefort Sea Port","Kayleefort","Gibraltar",GI,37.53881,-6.11827,Active
+GWZBO,"Port of Zboncakland","Zboncakland","Guinea-Bissau",GW,12.702857,-13.107467,Active
+SGWES,"Port of West Lillytown","West Lillytown","Singapore",SG,0.789281,102.560075,Active
+INHIN,"Hintzhaven Terminal","Hintzhaven","India",IN,20.753863,76.467434,Active
+NGNEW,"New Deondremouth Maritime Center","New Deondremouth","Nigeria",NG,9.728345,9.421742,Active
+IEKRE,"Kreigerberg Deepwater Port","Kreigerberg","Ireland",IE,51.61153,-7.937034,Active
+GGNOR,"Port of North Marleyview","North Marleyview","Guernsey",GG,50.035594,-1.635764,Active
+BMVIN,"Vincenzaborough Cargo Port","Vincenzaborough","Bermuda",BM,31.506497,-63.211688,Active
+CKNEW,"New Terrill Harbor","New Terrill","Cook Islands",CK,-22.188142,-160.883007,Active
+KHSPI,"Port of Spinkaville","Spinkaville","Cambodia",KH,14.685043,103.746265,Active
+ECWES,"Port of West Octavia","West Octavia","Ecuador",EC,-3.430127,-77.346926,Active
+KHORE,"Port of O'Reillyfort","O'Reillyfort","Cambodia",KH,11.727435,104.678662,Active
+BELAK,"Port of Lake Tara","Lake Tara","Belgium",BE,51.466049,4.73805,Active
+PSSCH,"Port of Schummberg","Schummberg","Palestine",PS,33.560895,34.542109,Active
+KZDAC,"Port of Dachport","Dachport","Kazakhstan",KZ,48.410371,68.342939,Active
+BQNEW,"Port of New Vernaview","New Vernaview","Caribbean Netherlands",BQ,13.829745,-68.532879,Active
+CNHOW,"Port of Howefort","Howefort","China",CN,36.669306,105.752811,Active
+KYMAG,"Port of Maggioborough","Maggioborough","Cayman Islands",KY,18.777753,-82.025535,Active
+MHMAR,"Marcusshire Harbor","Marcusshire","Marshall Islands",MH,7.977446,166.36417,Active
+JMLED,"Port of Lednerchester","Lednerchester","Jamaica",JM,16.866335,-78.055768,Active
+EHDAN,"Port of Daniellafurt","Daniellafurt","Western Sahara",EH,23.297469,-13.529441,Active
+BFPAR,"Port of Parisianfort","Parisianfort","Burkina Faso",BF,12.989437,-3.347662,Active
+AIJUN,"Juniushaven Container Terminal","Juniushaven","Anguilla",AI,16.626629,-62.226138,Active
+KYDIC,"Port of Dickinsonberg","Dickinsonberg","Cayman Islands",KY,18.905104,-82.861409,Active
+PYLUE,"Port of Luettgenhaven","Luettgenhaven","Paraguay",PY,-22.564573,-59.062413,Active
+KMNEW,"Port of New Celine","New Celine","Comoros",KM,-11.510397,43.389552,Active
+RUFAD,"Fadeltown Deepwater Port","Fadeltown","Russia",RU,61.12271,98.373745,Active
+IEBLI,"Port of Blickville","Blickville","Ireland",IE,54.749183,-8.350087,Active
+SDNEW,"Port of New Hassanborough","New Hassanborough","Sudan",SD,14.435016,29.292481,Active
+HUPOR,"Port of Port Tyrese","Port Tyrese","Hungary",HU,46.311483,20.529577,Active
+AOPOR,"Port of Port Haroldland","Port Haroldland","Angola",AO,-14.310039,19.639753,Active
+LATIA,"Port of Tiannamouth","Tiannamouth","Laos",LA,17.451625,104.022344,Active
+TDBAR,"Port of Bartonport","Bartonport","Chad",TD,16.847592,18.201148,Active
+TGREB,"Port of Rebecaville","Rebecaville","Togo",TG,8.797614,2.922811,Active
+MNSHA,"Port of Shaynaburgh","Shaynaburgh","Mongolia",MN,45.231655,104.395838,Active
+MAJON,"Jonesmouth Deepwater Port","Jonesmouth","Morocco",MA,32.856197,-6.955043,Active
+MSNEW,"Port of New Miaberg","New Miaberg","Montserrat",MS,16.384412,-60.540924,Active
+IDBER,"Berrychester Maritime Center","Berrychester","Indonesia",ID,-4.567914,119.954223,Active
+CWWIL,"Port of Willyburgh","Willyburgh","Curaçao",CW,12.20906,-70.844346,Active
+GRLEM,"Port of Lemkeburgh","Lemkeburgh","Greece",GR,39.011861,20.567405,Active
+DEVIC,"Port of Vickieville","Vickieville","Germany",DE,52.371077,9.401741,Active
+AUSOU,"South Kaia Cargo Port","South Kaia","Australia",AU,-27.359866,133.551467,Active
+PYDOM,"Port of Domenicktown","Domenicktown","Paraguay",PY,-23.627697,-57.021169,Active
+CWNEW,"Port of New Laurianeport","New Laurianeport","Curaçao",CW,12.220909,-70.116213,Active
+ZAJUS,"Port of Justynfort","Justynfort","South Africa",ZA,-28.810673,25.485149,Active
+GEJOH,"Port of Johnsview","Johnsview","Georgia",GE,41.729129,43.446954,Active
+MYPEN,"Port of Penelopeton","Penelopeton","Malaysia",MY,3.924604,110.84201,Active
+BABOD,"Bodeport Deepwater Port","Bodeport","Bosnia and Herzegovina",BA,45.930462,17.731476,Active
+SJKAM,"Port of Kamrynside","Kamrynside","Svalbard and Jan Mayen",SJ,76.412596,19.342411,Active
+FRWES,"Port of West Darius","West Darius","France",FR,45.994437,2.0058,Active
+BBPOR,"Port of Port Kassandra","Port Kassandra","Barbados",BB,15.070388,-57.72168,Active
+GHGIS,"Port of Gislasonmouth","Gislasonmouth","Ghana",GH,6.267444,-1.32514,Active
+BOWES,"Port of West Chyna","West Chyna","Bolivia",BO,-18.521983,-65.996058,Active
+SSPRI,"Priceshire Maritime Center","Priceshire","South Sudan",SS,5.56855,30.439054,Active
+KWNOR,"North Daphnee Harbor","North Daphnee","Kuwait",KW,31.179214,45.158921,Active
+VABON,"Bonniefurt Container Terminal","Bonniefurt","Vatican City",VA,41.886079,11.76339,Active
+SALAK,"Port of Lake Ludieton","Lake Ludieton","Saudi Arabia",SA,26.572296,45.449533,Active
+GSNOR,"Port of North Madge","North Madge","South Georgia",GS,-53.753738,-37.117277,Active
+AXREI,"Reingerfurt Sea Port","Reingerfurt","Åland Islands",AX,58.395224,18.966074,Active
+ATJAS,"Port of Jastport","Jastport","Austria",AT,46.58943,15.110291,Active
+VUPOR,"Port of Port Justonbury","Port Justonbury","Vanuatu",VU,-16.128454,168.933403,Active
+IENIC,"Port of Nicolaston","Nicolaston","Ireland",IE,51.187025,-9.898174,Active
+BHWES,"West Abraham Maritime Center","West Abraham","Bahrain",BH,27.187717,51.832238,Active
+GQJEA,"Jeaniefort Container Terminal","Jeaniefort","Equatorial Guinea",GQ,3.887607,10.910053,Active
+MRCAR,"Carissaview Terminal","Carissaview","Mauritania",MR,18.311216,-10.457589,Active
+MFWIZ,"Port of Wizaville","Wizaville","Saint Martin",MF,19.200714,-61.848158,Active
+GACAM,"Camilleberg Deepwater Port","Camilleberg","Gabon",GA,-2.31258,11.839718,Active
+BISOU,"Port of South Kathryn","South Kathryn","Burundi",BI,-2.897686,29.062115,Active
+NILIT,"Littleton Maritime Center","Littleton","Nicaragua",NI,12.670382,-86.585745,Active
+SVMCG,"Port of McGlynnmouth","McGlynnmouth","El Salvador",SV,13.560497,-90.256283,Active
+VANEW,"Port of New Katrinaside","New Katrinaside","Vatican City",VA,39.962742,12.861436,Active
+GYORV,"Port of Orvalborough","Orvalborough","Guyana",GY,3.581317,-58.335925,Active
+FMLAK,"Port of Lake Furman","Lake Furman","Micronesia",FM,7.76046,160.152636,Active
+SREAS,"East Jefferey Harbor","East Jefferey","Suriname",SR,4.516523,-57.113073,Active
+NLPOR,"Port of Port Sedrickmouth","Port Sedrickmouth","Netherlands",NL,50.950448,6.11343,Active
+MOWES,"Port of West Nicholas","West Nicholas","Macau",MO,20.55893,111.646605,Active
+PFEAS,"Port of East Nicholaus","East Nicholaus","French Polynesia",PF,-19.392182,-149.701013,Active
+CFNOR,"Port of North Idellview","North Idellview","Central African Republic",CF,7.567569,19.55951,Active
+PWLAK,"Lake Darronchester Container Terminal","Lake Darronchester","Palau",PW,7.741789,133.84516,Active
+CZSTA,"Stammchester Cargo Port","Stammchester","Czechia",CZ,47.854445,14.749947,Active
+KYREX,"Rexton Deepwater Port","Rexton","Cayman Islands",KY,20.935742,-83.006614,Active
+MNNOR,"Port of North Cadenhaven","North Cadenhaven","Mongolia",MN,44.248681,106.646115,Active
+TKVIV,"Vivianneport Sea Port","Vivianneport","Tokelau",TK,-10.071096,-171.333394,Active
+SGNOR,"Port of North Marcelo","North Marcelo","Singapore",SG,1.008821,102.209825,Active
+MDFLO,"Flossieville Harbor","Flossieville","Moldova",MD,45.4959,29.28603,Active
+BNKEE,"Port of Keeblerbury","Keeblerbury","Brunei",BN,4.213724,115.394012,Active
+BBBLI,"Port of Blickfort","Blickfort","Barbados",BB,13.220753,-57.871735,Active
+PTEAS,"Port of East Claudmouth","East Claudmouth","Portugal",PT,38.300973,-7.488815,Active
+CXEAS,"Port of East Masonburgh","East Masonburgh","Christmas Island",CX,-12.33729,106.991657,Active
+TVELI,"Port of Eliasport","Eliasport","Tuvalu",TV,-6.265249,179.441078,Active
+SLWUC,"Wuckertmouth Deepwater Port","Wuckertmouth","Sierra Leone",SL,7.949249,-11.78881,Active
+CVNEW,"Port of New Kailyn","New Kailyn","Cabo Verde",CV,15.670267,-21.48997,Active
+UZLAU,"Laurystad Sea Port","Laurystad","Uzbekistan",UZ,40.254722,64.870409,Active
+BSBRO,"Port of Brookschester","Brookschester","Bahamas",BS,23.084731,-75.869742,Active
+VNERN,"Port of Ernserberg","Ernserberg","Vietnam",VN,17.419963,108.193419,Active
+WSLUE,"Port of Lueilwitzshire","Lueilwitzshire","Samoa",WS,-13.072919,-170.944601,Active
+NRKER,"Port of Kerlukeville","Kerlukeville","Nauru",NR,-0.08267,168.556759,Active
+DOLAK,"Port of Lake Julienstad","Lake Julienstad","Dominican Republic",DO,17.426709,-69.012655,Active
+EGFAY,"Port of Fayhaven","Fayhaven","Egypt",EG,28.361185,31.483364,Active
+CFSOU,"Port of South Oscar","South Oscar","Central African Republic",CF,8.276725,21.569921,Active
+DZVEL,"Port of Velvamouth","Velvamouth","Algeria",DZ,28.955316,4.585684,Active
+LTDOL,"Port of Doloresville","Doloresville","Lithuania",LT,55.04199,23.884062,Active
+PWRYA,"Port of Ryanfort","Ryanfort","Palau",PW,8.489092,133.685113,Active
+UGTRE,"Trevorside Sea Port","Trevorside","Uganda",UG,2.335971,32.158137,Active
+BNHER,"Port of Hermistonland","Hermistonland","Brunei",BN,4.07044,113.411159,Active
+AFWES,"West Maurice Deepwater Port","West Maurice","Afghanistan",AF,33.216337,63.667537,Active
+SJMON,"Port of Monserratside","Monserratside","Svalbard and Jan Mayen",SJ,79.630551,20.531039,Active
+NLCOL,"Port of Coleberg","Coleberg","Netherlands",NL,53.01686,5.597553,Active
+TJBUC,"Port of Buckridgeland","Buckridgeland","Tajikistan",TJ,38.725742,72.669438,Active
+JOJAR,"Port of Jaredview","Jaredview","Jordan",JO,32.496476,36.643888,Active
+SLNOR,"Port of North Spencer","North Spencer","Sierra Leone",SL,7.880477,-10.578496,Active
+PREAS,"Port of East Juanitaside","East Juanitaside","Puerto Rico",PR,20.246484,-67.390923,Active
+ERDEL,"Delfinachester Container Terminal","Delfinachester","Eritrea",ER,14.431271,40.202382,Active
+PMSOU,"Port of South Amyfurt","South Amyfurt","Saint Pierre and Miquelon",PM,47.128859,-58.249728,Active
+USWAL,"Port of Walshfort","Walshfort","United States",US,39.442557,-96.681996,Active
+BETUR,"Turnershire Cargo Port","Turnershire","Belgium",BE,51.203218,5.702549,Active
+TNEAS,"East Jena Deepwater Port","East Jena","Tunisia",TN,32.096352,8.379872,Active
+FOAGL,"Port of Aglaeberg","Aglaeberg","Faroe Islands",FO,61.332017,-5.385787,Active
+AWLAK,"Port of Lake Rosalindahaven","Lake Rosalindahaven","Aruba",AW,14.074521,-69.613973,Active
+ZWPOR,"Port Melissatown Container Terminal","Port Melissatown","Zimbabwe",ZW,-19.612023,31.647505,Active
+FONEW,"Port of New Araceli","New Araceli","Faroe Islands",FO,62.399465,-8.472643,Active
+UMMAR,"Port of Mariantown","Mariantown","United States Minor Outlying Islands",UM,21.186104,165.920838,Active
+HKBOG,"Port of Bogisichstad","Bogisichstad","Hong Kong",HK,23.424925,114.571894,Active
+FKKUN,"Kundeland Maritime Center","Kundeland","Falkland Islands",FK,-52.551804,-60.863564,Active
+MLMAN,"Port of Mantemouth","Mantemouth","Mali",ML,15.188311,-4.931822,Active
+LYANN,"Port of Annabelletown","Annabelletown","Libya",LY,23.122851,15.788707,Active
+GIAND,"Port of Andersonland","Andersonland","Gibraltar",GI,35.40126,-4.132962,Active
+TWKUH,"Kuhlmanfurt Maritime Center","Kuhlmanfurt","Taiwan",TW,21.509775,122.877174,Active
+CZSCH,"Port of Schoenchester","Schoenchester","Czechia",CZ,48.902208,15.530419,Active
+PAGLE,"Glendashire Cargo Port","Glendashire","Panama",PA,8.593123,-78.441279,Active
+AMSOU,"Port of South Gladyce","South Gladyce","Armenia",AM,41.831767,46.834841,Active
+MFNOR,"Port of North Carlos","North Carlos","Saint Martin",MF,18.46316,-61.828123,Active
+NCPOR,"Port Benton Container Terminal","Port Benton","New Caledonia",NC,-21.414943,166.798215,Active
+BMHIL,"Port of Hillardville","Hillardville","Bermuda",BM,30.735948,-66.588442,Active
+PFVIR,"Virgilstad Terminal","Virgilstad","French Polynesia",PF,-15.735813,-149.332053,Active
+BNSOU,"South Willardchester Deepwater Port","South Willardchester","Brunei",BN,4.99266,112.689128,Active
+AFHAR,"Port of Harveyfort","Harveyfort","Afghanistan",AF,32.08205,66.526789,Active
+COORT,"Port of Ortizstad","Ortizstad","Colombia",CO,3.532374,-72.105763,Active
+GDSUS,"Susanashire Container Terminal","Susanashire","Grenada",GD,10.596691,-62.485405,Active
+LTEAS,"East Abel Sea Port","East Abel","Lithuania",LT,56.561586,22.209225,Active
+NGABE,"Port of Abernathybury","Abernathybury","Nigeria",NG,9.017307,6.164624,Active
+AZPOR,"Port Miracletown Maritime Center","Port Miracletown","Azerbaijan",AZ,39.840947,46.721879,Active
+SEPOR,"Port Wilhelmineport Sea Port","Port Wilhelmineport","Sweden",SE,63.279489,13.768594,Active
+MGDAN,"Port of Dandreshire","Dandreshire","Madagascar",MG,-19.17437,48.839646,Active
+ETNOR,"Port of North Immanuelberg","North Immanuelberg","Ethiopia",ET,6.545241,39.479023,Active
+HMPOR,"Port Sydneebury Terminal","Port Sydneebury","Heard Island and McDonald Islands",HM,-53.590316,74.707808,Active
+MCLUC,"Port of Lucytown","Lucytown","Monaco",MC,43.286847,6.797461,Active

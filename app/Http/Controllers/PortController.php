@@ -19,11 +19,15 @@ class PortController extends Controller
 
     public function index(Request $request)
     {
-        $filters = $request->only(['search', 'country_id', 'status', 'sort_by', 'sort_dir']);
-        $ports = $this->portService->getPaginatedPorts($filters, 10);
+        $filters  = $request->only(['search', 'country_id', 'status', 'sort_by', 'sort_dir']);
+        $ports    = $this->portService->getPaginatedPorts($filters, 10);
         $countries = $this->portService->getAllCountries();
-        
-        return view('ports.index', compact('ports', 'filters', 'countries'));
+
+        // Map data — all ports (no pagination) that have coordinates, respecting same filters
+        $mapFilters = $request->only(['search', 'country_id', 'status']);
+        $mapPorts   = $this->portService->getMapData($mapFilters);
+
+        return view('ports.index', compact('ports', 'filters', 'countries', 'mapPorts'));
     }
 
     public function create()
@@ -40,7 +44,22 @@ class PortController extends Controller
 
     public function show(Port $port)
     {
+        $port->load(['country.weatherData']);
         return view('ports.show', compact('port'));
+    }
+
+    /**
+     * AJAX: return ports belonging to a given country as JSON.
+     * Used by the dependent dropdown on the Shipment create/edit forms.
+     *
+     * GET /ports/by-country/{countryId}
+     *
+     * Response: [{"id":1,"port_name":"Tanjung Priok","port_code":"IDJKT"}, …]
+     */
+    public function byCountry(int $countryId)
+    {
+        $ports = $this->portService->getPortsByCountry($countryId);
+        return response()->json($ports);
     }
 
     public function edit(Port $port)

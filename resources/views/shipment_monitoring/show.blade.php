@@ -2,69 +2,69 @@
 
 @section('content')
 <div class="container-fluid">
+
+    {{-- Header --}}
     <div class="d-flex justify-content-between align-items-center mb-4">
-        <h2 class="m-0"><i class="bi bi-display me-2"></i>Shipment Monitoring Detail</h2>
-        <div>
-            <a href="{{ route('shipment-monitoring.index') }}" class="btn btn-outline-secondary">
-                <i class="bi bi-arrow-left"></i> Back to Dashboard
+        <div class="d-flex align-items-center gap-3">
+            <a href="{{ route('shipment-monitoring.index') }}" class="btn btn-outline-secondary btn-sm">
+                <i class="bi bi-arrow-left me-1"></i> {{ __('buttons.back') }}
             </a>
+            <div>
+                <h2 class="m-0"><i class="bi bi-display me-2 text-primary"></i>{{ __('monitoring.detail_title') }}</h2>
+                <p class="text-muted mb-0 mt-1 small font-monospace">{{ $shipment->shipment_code }}</p>
+            </div>
         </div>
     </div>
 
-    {{-- Sprint 6: Interactive Shipment Map --}}
-    <div id="shipment-map-placeholder" class="d-none"></div>
-    
-    {{-- Hidden data for Sprint 6 --}}
-    <div id="map-data" class="d-none" data-map="{{ json_encode($mapData) }}"></div>
-
     <div class="row g-4">
+
         {{-- 1. Shipment Information --}}
         <div class="col-md-6">
-            <div class="card shadow-sm border-0 h-100" style="border-radius: 16px;">
-                <div class="card-header bg-white border-bottom p-4" style="border-top-left-radius:16px;border-top-right-radius:16px;">
+            <div class="card shadow-sm border-0 h-100" style="border-radius:16px;">
+                <div class="card-header bg-white border-bottom p-4" style="border-radius:16px 16px 0 0;">
                     <div class="d-flex justify-content-between align-items-center">
-                        <h5 class="mb-0 fw-bold"><i class="bi bi-box-seam text-primary me-2"></i>Shipment Information</h5>
+                        <h5 class="mb-0 fw-bold"><i class="bi bi-box-seam text-primary me-2"></i>{{ __('monitoring.shipment_info') }}</h5>
                         <span class="badge bg-secondary">{{ $shipment->shipment_status }}</span>
                     </div>
                 </div>
                 <div class="card-body p-4">
                     <div class="row g-3">
                         <div class="col-6">
-                            <div class="text-muted small">Shipment Code</div>
+                            <div class="text-muted small">{{ __('shipments.code') }}</div>
                             <div class="fw-bold font-monospace">{{ $shipment->shipment_code }}</div>
                         </div>
                         <div class="col-6">
-                            <div class="text-muted small">Cargo</div>
+                            <div class="text-muted small">{{ __('shipments.cargo_type') }}</div>
                             <div class="fw-semibold">{{ $shipment->cargo_type }}</div>
                         </div>
                         <div class="col-6">
-                            <div class="text-muted small">Origin</div>
-                            <div class="fw-semibold">{{ $shipment->originCountry->country_name ?? '-' }}</div>
-                            <div class="text-muted small">{{ $shipment->originPort->port_name ?? '-' }}</div>
+                            <div class="text-muted small">{{ __('shipments.origin') }}</div>
+                            <div class="fw-semibold">{{ $shipment->originCountry->country_name ?? '—' }}</div>
+                            <div class="text-muted small">{{ $shipment->originPort->port_name ?? '—' }}</div>
                         </div>
                         <div class="col-6">
-                            <div class="text-muted small">Destination</div>
-                            <div class="fw-semibold">{{ $shipment->destinationCountry->country_name ?? '-' }}</div>
-                            <div class="text-muted small">{{ $shipment->destinationPort->port_name ?? '-' }}</div>
+                            <div class="text-muted small">{{ __('shipments.destination') }}</div>
+                            <div class="fw-semibold">{{ $shipment->destinationCountry->country_name ?? '—' }}</div>
+                            <div class="text-muted small">{{ $shipment->destinationPort->port_name ?? '—' }}</div>
                         </div>
                         <div class="col-6">
-                            <div class="text-muted small">Departure Date</div>
-                            <div class="fw-semibold">{{ $shipment->departure_date?->format('d M Y') ?? '-' }}</div>
+                            <div class="text-muted small">{{ __('shipments.departure') }}</div>
+                            <div class="fw-semibold">{{ $shipment->departure_date?->format('d M Y') ?? '—' }}</div>
                         </div>
                         <div class="col-6">
-                            <div class="text-muted small">Estimated Arrival</div>
-                            <div class="fw-semibold">{{ $shipment->estimated_arrival?->format('d M Y') ?? '-' }}</div>
+                            <div class="text-muted small">{{ __('shipments.est_arrival') }}</div>
+                            <div class="fw-semibold">{{ $shipment->estimated_arrival?->format('d M Y') ?? '—' }}</div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
 
-        {{-- 2. Recommendation & Action Required --}}
+        {{-- 2. Recommendation --}}
         <div class="col-md-6">
-            <div class="card shadow-sm border-0 h-100" style="border-radius: 16px;">
-                <div class="card-header bg-white border-bottom p-4" style="border-top-left-radius:16px;border-top-right-radius:16px;">
-                    <h5 class="mb-0 fw-bold"><i class="bi bi-lightbulb text-warning me-2"></i>Recommendation Strategy</h5>
+            <div class="card shadow-sm border-0 h-100" style="border-radius:16px;">
+                <div class="card-header bg-white border-bottom p-4" style="border-radius:16px 16px 0 0;">
+                    <h5 class="mb-0 fw-bold"><i class="bi bi-lightbulb text-warning me-2"></i>{{ __('monitoring.recommendation_strategy') }}</h5>
                 </div>
                 <div class="card-body p-4">
                     @if($shipment->shipmentRecommendation)
@@ -83,27 +83,25 @@
                                 default              => 'bi-info-circle-fill text-secondary',
                             };
                         @endphp
-                        
                         <div class="p-4 rounded mb-4 {{ $recBadgeClass }} text-center">
                             <i class="bi {{ $iconClass }} fs-1 mb-2 d-block"></i>
                             <h4 class="fw-bold mb-1">{{ $rec->recommendation_status }}</h4>
                         </div>
-
                         <div class="mb-3">
-                            <div class="text-muted small mb-1">Recommendation</div>
+                            <div class="text-muted small mb-1">{{ __('comparison.recommendation') }}</div>
                             <div class="fs-5 fw-semibold">{{ $rec->recommendation }}</div>
                         </div>
                         <div>
-                            <div class="text-muted small mb-1">Action Required</div>
+                            <div class="text-muted small mb-1">{{ __('monitoring.action_required') }}</div>
                             <div class="fs-5 fw-semibold text-danger">{{ $rec->action_required }}</div>
                         </div>
                         <div class="mt-3 text-end text-muted small">
-                            Last Updated: {{ $rec->updated_at->format('d M Y, H:i') }}
+                            {{ __('weather.last_updated') }}: {{ $rec->updated_at->format('d M Y, H:i') }}
                         </div>
                     @else
                         <div class="text-center py-5 text-muted">
                             <i class="bi bi-gear-wide-connected fs-1 d-block mb-2"></i>
-                            No recommendation generated yet.
+                            {{ __('monitoring.no_recommendation') }}
                         </div>
                     @endif
                 </div>
@@ -112,9 +110,9 @@
 
         {{-- 3. Route Risk --}}
         <div class="col-md-6">
-            <div class="card shadow-sm border-0 h-100" style="border-radius: 16px;">
-                <div class="card-header bg-white border-bottom p-4" style="border-top-left-radius:16px;border-top-right-radius:16px;">
-                    <h5 class="mb-0 fw-bold"><i class="bi bi-graph-up-arrow text-info me-2"></i>Route Risk Analysis</h5>
+            <div class="card shadow-sm border-0 h-100" style="border-radius:16px;">
+                <div class="card-header bg-white border-bottom p-4" style="border-radius:16px 16px 0 0;">
+                    <h5 class="mb-0 fw-bold"><i class="bi bi-graph-up-arrow text-info me-2"></i>{{ __('monitoring.route_risk') }}</h5>
                 </div>
                 <div class="card-body p-4">
                     @if($shipment->routeRiskAnalysis)
@@ -129,7 +127,7 @@
                         @endphp
                         <div class="d-flex justify-content-between align-items-center mb-4">
                             <div>
-                                <div class="text-muted small">Route Score</div>
+                                <div class="text-muted small">{{ __('monitoring.route_score') }}</div>
                                 <div class="display-4 fw-bold">{{ number_format($route->route_score, 1) }}</div>
                             </div>
                             <span class="badge {{ $routeBadge }} fs-5 px-4 py-2">{{ $route->risk_level }}</span>
@@ -137,30 +135,30 @@
                         <div class="row g-3">
                             <div class="col-4">
                                 <div class="border rounded p-2 text-center">
-                                    <div class="text-muted small">Origin Risk</div>
+                                    <div class="text-muted small">{{ __('monitoring.origin_risk') }}</div>
                                     <div class="fw-bold fs-5">{{ number_format($route->origin_country_risk, 1) }}</div>
                                 </div>
                             </div>
                             <div class="col-4">
                                 <div class="border rounded p-2 text-center">
-                                    <div class="text-muted small">Dest Risk</div>
+                                    <div class="text-muted small">{{ __('monitoring.dest_risk') }}</div>
                                     <div class="fw-bold fs-5">{{ number_format($route->destination_country_risk, 1) }}</div>
                                 </div>
                             </div>
                             <div class="col-4">
                                 <div class="border rounded p-2 text-center">
-                                    <div class="text-muted small">Weather</div>
+                                    <div class="text-muted small">{{ __('weather.title') }}</div>
                                     <div class="fw-bold fs-5">{{ number_format($route->weather_risk, 1) }}</div>
                                 </div>
                             </div>
                         </div>
                         <div class="mt-4 text-end text-muted small">
-                            Last Updated: {{ $route->updated_at->format('d M Y, H:i') }}
+                            {{ __('weather.last_updated') }}: {{ $route->updated_at->format('d M Y, H:i') }}
                         </div>
                     @else
                         <div class="text-center py-5 text-muted">
                             <i class="bi bi-clock-history fs-1 d-block mb-2"></i>
-                            Route analysis pending.
+                            {{ __('monitoring.analysis_pending') }}
                         </div>
                     @endif
                 </div>
@@ -169,9 +167,9 @@
 
         {{-- 4. Shipment Risk --}}
         <div class="col-md-6">
-            <div class="card shadow-sm border-0 h-100" style="border-radius: 16px;">
-                <div class="card-header bg-white border-bottom p-4" style="border-top-left-radius:16px;border-top-right-radius:16px;">
-                    <h5 class="mb-0 fw-bold"><i class="bi bi-shield-check text-success me-2"></i>Shipment Risk Analysis</h5>
+            <div class="card shadow-sm border-0 h-100" style="border-radius:16px;">
+                <div class="card-header bg-white border-bottom p-4" style="border-radius:16px 16px 0 0;">
+                    <h5 class="mb-0 fw-bold"><i class="bi bi-shield-check text-success me-2"></i>{{ __('monitoring.shipment_risk') }}</h5>
                 </div>
                 <div class="card-body p-4">
                     @if($shipment->shipmentRiskAnalysis)
@@ -186,22 +184,22 @@
                         @endphp
                         <div class="d-flex justify-content-between align-items-center mb-4">
                             <div>
-                                <div class="text-muted small">Overall Score</div>
+                                <div class="text-muted small">{{ __('monitoring.overall_score') }}</div>
                                 <div class="display-4 fw-bold">{{ number_format($sra->shipment_risk_score, 1) }}</div>
                             </div>
                             <span class="badge {{ $sraBadge }} fs-5 px-4 py-2">{{ $sra->risk_level }}</span>
                         </div>
                         <div class="border rounded p-3 bg-light">
-                            <div class="text-muted small fw-bold mb-1">Analysis Summary</div>
-                            <p class="mb-0">{{ $sra->analysis_summary ?: 'No summary available.' }}</p>
+                            <div class="text-muted small fw-bold mb-1">{{ __('monitoring.analysis_summary') }}</div>
+                            <p class="mb-0">{{ $sra->analysis_summary ?: __('monitoring.no_summary') }}</p>
                         </div>
                         <div class="mt-4 text-end text-muted small">
-                            Last Updated: {{ $sra->updated_at->format('d M Y, H:i') }}
+                            {{ __('weather.last_updated') }}: {{ $sra->updated_at->format('d M Y, H:i') }}
                         </div>
                     @else
                         <div class="text-center py-5 text-muted">
                             <i class="bi bi-clock-history fs-1 d-block mb-2"></i>
-                            Shipment analysis pending.
+                            {{ __('monitoring.analysis_pending') }}
                         </div>
                     @endif
                 </div>

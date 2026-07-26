@@ -66,4 +66,40 @@ class PortRepository implements PortRepositoryInterface
     {
         return Country::orderBy('country_name', 'asc')->get();
     }
+
+    public function getAll()
+    {
+        return Port::with('country')->orderBy('port_name', 'asc')->get();
+    }
+
+    public function getByCountry(int $countryId)
+    {
+        return Port::where('country_id', $countryId)
+            ->orderBy('port_name', 'asc')
+            ->get(['id', 'port_name', 'port_code']);
+    }
+
+    public function getAllForMap(array $filters = [])
+    {
+        $query = Port::with('country')->whereNotNull('latitude')->whereNotNull('longitude');
+
+        if (!empty($filters['search'])) {
+            $search = $filters['search'];
+            $query->where(function($q) use ($search) {
+                $q->where('port_name', 'like', "%{$search}%")
+                  ->orWhere('port_code', 'like', "%{$search}%")
+                  ->orWhere('city', 'like', "%{$search}%");
+            });
+        }
+
+        if (!empty($filters['country_id'])) {
+            $query->where('country_id', $filters['country_id']);
+        }
+
+        if (!empty($filters['status'])) {
+            $query->where('status', $filters['status']);
+        }
+
+        return $query->get();
+    }
 }

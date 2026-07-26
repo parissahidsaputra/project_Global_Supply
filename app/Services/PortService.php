@@ -42,4 +42,29 @@ class PortService
     {
         return $this->portRepository->getAllCountries();
     }
+
+    public function getPortsByCountry(int $countryId)
+    {
+        return $this->portRepository->getByCountry($countryId);
+    }
+
+    public function getMapData(array $filters = [])
+    {
+        $ports = $this->portRepository->getAllForMap($filters);
+
+        $totalPorts = $ports->count();
+        $activePorts = $ports->where('status', 'Active')->count();
+        $inactivePorts = $ports->where('status', 'Inactive')->count();
+        $countriesCovered = $ports->pluck('country_id')->unique()->count();
+
+        return [
+            'ports' => $ports,
+            'summary' => [
+                'total_ports'      => $totalPorts,
+                'active_ports'     => $activePorts,
+                'inactive_ports'   => $inactivePorts,
+                'countries_covered'=> $countriesCovered,
+            ]
+        ];
+    }
 }

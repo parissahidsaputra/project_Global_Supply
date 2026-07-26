@@ -41,7 +41,7 @@ class CountryController extends Controller
 
     public function show(Country $country)
     {
-        // Not specifically requested but good practice for resource controller
+        $country->load(['ports', 'weatherData', 'exchangeRates', 'newsArticles']);
         return view('countries.show', compact('country'));
     }
 

@@ -2,23 +2,37 @@
 
 namespace Database\Seeders;
 
-use Illuminate\Database\Console\Seeds\WithoutModelEvents;
+use App\Models\Role;
+use App\Models\User;
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\Hash;
 
 class UserSeeder extends Seeder
 {
-    /**
-     * Run the database seeds.
-     */
     public function run(): void
     {
-        $role = \App\Models\Role::where('name', 'Administrator')->first();
+        // ── Administrator ─────────────────────────────────────────────
+        $adminRole = Role::where('name', 'Administrator')->first();
 
-        \App\Models\User::create([
-            'role_id' => $role->id ?? 1,
-            'name' => 'Administrator',
-            'email' => 'admin@admin.com',
-            'password' => \Illuminate\Support\Facades\Hash::make('password'),
-        ]);
+        User::firstOrCreate(
+            ['email' => 'admin@admin.com'],
+            [
+                'role_id'  => $adminRole?->id ?? 1,
+                'name'     => 'Administrator',
+                'password' => Hash::make('password'),
+            ]
+        );
+
+        // ── Default User (for the user dashboard) ─────────────────────
+        $userRole = Role::where('name', 'User')->first();
+
+        User::firstOrCreate(
+            ['email' => 'user@example.com'],
+            [
+                'role_id'  => $userRole?->id ?? 2,
+                'name'     => 'Demo User',
+                'password' => Hash::make('password'),
+            ]
+        );
     }
 }

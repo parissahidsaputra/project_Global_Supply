@@ -11,8 +11,18 @@ class WeatherRepository implements WeatherRepositoryInterface
         return WeatherData::updateOrCreate($attributes, $values);
     }
 
-    public function getPaginated(int $perPage = 10)
+    public function getPaginated(int $perPage = 10, ?string $search = null)
     {
-        return WeatherData::with('country')->paginate($perPage);
+        $query = WeatherData::with('country');
+
+        if ($search) {
+            $query->whereHas('country', function ($q) use ($search) {
+                $q->where('country_name', 'like', "%{$search}%")
+                  ->orWhere('iso2_code', 'like', "%{$search}%")
+                  ->orWhere('iso3_code', 'like', "%{$search}%");
+            });
+        }
+
+        return $query->paginate($perPage);
     }
 }

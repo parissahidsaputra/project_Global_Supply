@@ -2,13 +2,17 @@
 
 @section('content')
 <div class="container-fluid">
+
+    {{-- Header --}}
     <div class="d-flex justify-content-between align-items-center mb-4">
-        <h2 class="m-0"><i class="bi bi-lightbulb me-2"></i>Shipment Recommendations</h2>
+        <div>
+            <h2 class="m-0"><i class="bi bi-lightbulb me-2 text-warning"></i>{{ __('monitoring.recommendations_title') }}</h2>
+        </div>
         <form action="{{ route('shipment-recommendations.analyse-all') }}" method="POST">
             @csrf
             <button type="submit" class="btn btn-warning"
-                    onclick="return confirm('Generate recommendations for ALL shipments? This will also update all underlying risk analyses.')">
-                <i class="bi bi-gear-wide-connected me-1"></i> Generate All Recommendations
+                    onclick="return confirm('{{ __('monitoring.generate_all_confirm') }}')">
+                <i class="bi bi-gear-wide-connected me-1"></i> {{ __('monitoring.generate_all') }}
             </button>
         </form>
     </div>
@@ -27,13 +31,13 @@
     </div>
     @endif
 
-    <div class="card shadow-sm border-0" style="border-radius: 16px;">
-        {{-- Filters --}}
-        <div class="card-header bg-white border-bottom p-4" style="border-top-left-radius:16px;border-top-right-radius:16px;">
+    <div class="card shadow-sm border-0" style="border-radius:16px;">
+        {{-- Filter --}}
+        <div class="card-header bg-white border-bottom p-4" style="border-radius:16px 16px 0 0;">
             <form action="{{ route('shipment-recommendations.index') }}" method="GET" class="row g-3">
                 <div class="col-md-3">
                     <select name="recommendation_status" class="form-select">
-                        <option value="">All Statuses</option>
+                        <option value="">{{ __('monitoring.all_statuses') }}</option>
                         @foreach($statuses as $status)
                             <option value="{{ $status }}" {{ request('recommendation_status') == $status ? 'selected' : '' }}>
                                 {{ $status }}
@@ -41,14 +45,14 @@
                         @endforeach
                     </select>
                 </div>
-                <div class="col-md-2">
-                    <button type="submit" class="btn btn-outline-secondary w-100">
-                        <i class="bi bi-search"></i> Filter
+                <div class="col-auto">
+                    <button type="submit" class="btn btn-outline-secondary">
+                        <i class="bi bi-search me-1"></i> {{ __('buttons.filter') }}
                     </button>
                 </div>
-                <div class="col-md-1">
-                    <a href="{{ route('shipment-recommendations.index') }}" class="btn btn-outline-danger w-100">
-                        <i class="bi bi-x-circle"></i>
+                <div class="col-auto">
+                    <a href="{{ route('shipment-recommendations.index') }}" class="btn btn-outline-danger">
+                        <i class="bi bi-x-circle me-1"></i> {{ __('buttons.reset') }}
                     </a>
                 </div>
             </form>
@@ -60,18 +64,19 @@
                 <table class="table table-hover align-middle mb-0">
                     <thead class="table-light">
                         <tr>
-                            <th class="ps-4">No</th>
-                            <th>Shipment</th>
-                            <th>Route</th>
-                            <th class="text-center">Risk Score</th>
-                            <th>Recommendation</th>
+                            <th class="ps-4">#</th>
+                            <th>{{ __('shipments.code') }}</th>
+                            <th>{{ __('monitoring.route_risk_title') }}</th>
+                            <th class="text-center">{{ __('monitoring.risk_score') }}</th>
+                            <th>{{ __('comparison.recommendation') }}</th>
                             <th class="text-center">
                                 <a href="?sort_by=recommendation_status&sort_dir={{ request('sort_dir') == 'asc' ? 'desc' : 'asc' }}&recommendation_status={{ request('recommendation_status') }}"
                                    class="text-decoration-none text-dark">
-                                    Status {!! request('sort_by') == 'recommendation_status' ? (request('sort_dir') == 'asc' ? '<i class="bi bi-caret-up-fill"></i>' : '<i class="bi bi-caret-down-fill"></i>') : '' !!}
+                                    {{ __('shipments.status') }}
+                                    {!! request('sort_by')=='recommendation_status'?(request('sort_dir')=='asc'?'<i class="bi bi-caret-up-fill"></i>':'<i class="bi bi-caret-down-fill"></i>'):'' !!}
                                 </a>
                             </th>
-                            <th class="pe-4 text-center">Action</th>
+                            <th class="pe-4 text-center">{{ __('ports.details') }}</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -85,24 +90,24 @@
                             };
                         @endphp
                         <tr>
-                            <td class="ps-4">{{ $recommendations->firstItem() + $index }}</td>
-                            <td class="font-monospace fw-bold">{{ $rec->shipment->shipment_code ?? '-' }}</td>
+                            <td class="ps-4 text-muted small">{{ $recommendations->firstItem() + $index }}</td>
+                            <td class="font-monospace fw-bold text-primary">{{ $rec->shipment->shipment_code ?? '—' }}</td>
                             <td>
-                                <small>
-                                    {{ $rec->shipment->originPort->port_name ?? '-' }}
-                                    <i class="bi bi-arrow-right text-muted"></i>
-                                    {{ $rec->shipment->destinationPort->port_name ?? '-' }}
+                                <small class="text-muted">
+                                    {{ $rec->shipment->originPort->port_name ?? '—' }}
+                                    <i class="bi bi-arrow-right mx-1"></i>
+                                    {{ $rec->shipment->destinationPort->port_name ?? '—' }}
                                 </small>
                             </td>
                             <td class="text-center fw-bold">{{ number_format($rec->shipment_risk_score, 1) }}</td>
-                            <td>{{ $rec->recommendation }}</td>
+                            <td class="small">{{ $rec->recommendation }}</td>
                             <td class="text-center">
                                 <span class="badge {{ $badgeClass }}">{{ $rec->recommendation_status }}</span>
                             </td>
                             <td class="pe-4 text-center">
                                 <a href="{{ route('shipment-recommendations.show', $rec->id) }}"
-                                   class="btn btn-sm btn-outline-info" title="View Detail">
-                                    <i class="bi bi-eye"></i>
+                                   class="btn btn-sm btn-outline-info">
+                                    <i class="bi bi-eye me-1"></i> {{ __('buttons.view') }}
                                 </a>
                             </td>
                         </tr>
@@ -110,7 +115,7 @@
                         <tr>
                             <td colspan="7" class="text-center py-5 text-muted">
                                 <i class="bi bi-lightbulb-off fs-2 d-block mb-2"></i>
-                                No recommendations found. Generate recommendations from the Shipments page.
+                                {{ __('monitoring.no_recommendations') }}
                             </td>
                         </tr>
                         @endforelse
@@ -119,8 +124,7 @@
             </div>
         </div>
 
-        <div class="card-footer bg-white border-top p-4"
-             style="border-bottom-left-radius:16px;border-bottom-right-radius:16px;">
+        <div class="card-footer bg-white border-top p-4" style="border-radius:0 0 16px 16px;">
             {{ $recommendations->links('pagination::bootstrap-5') }}
         </div>
     </div>

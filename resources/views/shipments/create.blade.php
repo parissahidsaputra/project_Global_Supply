@@ -29,8 +29,11 @@
                     <div class="col-12"><h6 class="text-muted text-uppercase fw-bold border-bottom pb-2">Origin</h6></div>
 
                     <div class="col-md-6">
-                        <label class="form-label fw-bold">Origin Country <span class="text-danger">*</span></label>
-                        <select name="origin_country_id" class="form-select" required>
+                        <div class="d-flex justify-content-between align-items-center mb-1">
+                            <label class="form-label fw-bold mb-0">Origin Country <span class="text-danger">*</span></label>
+                            <span id="origin_risk_badge" class="badge bg-secondary" style="font-size:0.75rem; display:none;">Risk: -</span>
+                        </div>
+                        <select id="origin_country_id" name="origin_country_id" class="form-select" required>
                             <option value="">Select Country</option>
                             @foreach($countries as $country)
                                 <option value="{{ $country->id }}" {{ old('origin_country_id') == $country->id ? 'selected' : '' }}>
@@ -42,22 +45,21 @@
 
                     <div class="col-md-6">
                         <label class="form-label fw-bold">Origin Port <span class="text-danger">*</span></label>
-                        <select name="origin_port_id" class="form-select" required>
-                            <option value="">Select Port</option>
-                            @foreach($ports as $port)
-                                <option value="{{ $port->id }}" {{ old('origin_port_id') == $port->id ? 'selected' : '' }}>
-                                    {{ $port->port_name }} ({{ $port->port_code }})
-                                </option>
-                            @endforeach
+                        <select id="origin_port_id" name="origin_port_id" class="form-select" required disabled>
+                            <option value="">Select country first</option>
                         </select>
+                        <div class="form-text text-muted" id="origin_port_hint">Select an origin country to load available ports.</div>
                     </div>
 
                     {{-- Destination --}}
                     <div class="col-12"><h6 class="text-muted text-uppercase fw-bold border-bottom pb-2">Destination</h6></div>
 
                     <div class="col-md-6">
-                        <label class="form-label fw-bold">Destination Country <span class="text-danger">*</span></label>
-                        <select name="destination_country_id" class="form-select" required>
+                        <div class="d-flex justify-content-between align-items-center mb-1">
+                            <label class="form-label fw-bold mb-0">Destination Country <span class="text-danger">*</span></label>
+                            <span id="dest_risk_badge" class="badge bg-secondary" style="font-size:0.75rem; display:none;">Risk: -</span>
+                        </div>
+                        <select id="destination_country_id" name="destination_country_id" class="form-select" required>
                             <option value="">Select Country</option>
                             @foreach($countries as $country)
                                 <option value="{{ $country->id }}" {{ old('destination_country_id') == $country->id ? 'selected' : '' }}>
@@ -69,14 +71,10 @@
 
                     <div class="col-md-6">
                         <label class="form-label fw-bold">Destination Port <span class="text-danger">*</span></label>
-                        <select name="destination_port_id" class="form-select" required>
-                            <option value="">Select Port</option>
-                            @foreach($ports as $port)
-                                <option value="{{ $port->id }}" {{ old('destination_port_id') == $port->id ? 'selected' : '' }}>
-                                    {{ $port->port_name }} ({{ $port->port_code }})
-                                </option>
-                            @endforeach
+                        <select id="destination_port_id" name="destination_port_id" class="form-select" required disabled>
+                            <option value="">Select country first</option>
                         </select>
+                        <div class="form-text text-muted" id="destination_port_hint">Select a destination country to load available ports.</div>
                     </div>
 
                     {{-- Cargo --}}
@@ -138,4 +136,139 @@
         </div>
     </div>
 </div>
+@endsection
+
+@section('scripts')
+<script>
+(function () {
+    'use strict';
+
+    const PORTS_URL   = '/ports/by-country/';
+    const RISK_URL    = '/dashboard/country-risk/';
+    const oldOrigin   = '{{ old('origin_port_id') }}';
+    const oldDest     = '{{ old('destination_port_id') }}';
+
+    /**
+     * Fetch country risk and update badge
+     */
+    function loadCountryRisk(countryId, badgeEl) {
+        if (!countryId) {
+            badgeEl.style.display = 'none';
+            return;
+        }
+        
+        badgeEl.style.display = 'inline-block';
+        badgeEl.className = 'badge bg-secondary';
+        badgeEl.innerHTML = '<span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span> Calibrating...';
+
+        fetch(RISK_URL + countryId, {
+            headers: { 'X-Requested-With': 'XMLHttpRequest' }
+        })
+        .then(res => {
+            if (!res.ok) throw new Error('Network error');
+            return res.json();
+        })
+        .then(data => {
+            if (data.error) throw new Error(data.error);
+            
+            let bgClass = 'bg-success';
+            if (data.risk_level === 'MEDIUM') bgClass = 'bg-warning text-dark';
+            if (data.risk_level === 'HIGH') bgClass = 'bg-danger';
+
+            badgeEl.className = 'badge ' + bgClass;
+            badgeEl.innerHTML = `<i class="bi bi-shield-exclamation"></i> Risk: ${data.total_score} (${data.risk_level})`;
+        })
+        .catch(() => {
+            badgeEl.className = 'badge bg-danger';
+            badgeEl.textContent = 'Risk: Error';
+        });
+    }
+
+    /**
+     * Fetch ports for countryId and populate the given <select>.
+     * Re-selects oldPortId if it matches a returned port (for validation re-display).
+     */
+    function loadPorts(countryId, selectEl, hintEl, oldPortId = null) {
+        selectEl.disabled = true;
+        selectEl.innerHTML = '<option value="">Loading ports…</option>';
+        hintEl.textContent  = '';
+
+        if (!countryId) {
+            selectEl.innerHTML = '<option value="">Select country first</option>';
+            hintEl.textContent = 'Select a country to load available ports.';
+            return;
+        }
+
+        fetch(PORTS_URL + countryId, {
+            headers: { 'X-Requested-With': 'XMLHttpRequest' }
+        })
+        .then(function (res) {
+            if (!res.ok) throw new Error('Network error ' + res.status);
+            return res.json();
+        })
+        .then(function (ports) {
+            selectEl.innerHTML = '<option value="">Select Port</option>';
+
+            if (ports.length === 0) {
+                selectEl.innerHTML = '<option value="">No ports available for this country</option>';
+                hintEl.textContent  = 'No registered ports found for the selected country.';
+                return;
+            }
+
+            ports.forEach(function (port) {
+                const opt       = document.createElement('option');
+                opt.value       = port.id;
+                opt.textContent = port.port_name + (port.port_code ? ' (' + port.port_code + ')' : '');
+                if (String(oldPortId) === String(port.id)) {
+                    opt.selected = true;
+                }
+                selectEl.appendChild(opt);
+            });
+
+            selectEl.disabled = false;
+            hintEl.textContent = ports.length + ' port(s) available.';
+        })
+        .catch(function () {
+            selectEl.innerHTML = '<option value="">Error loading ports — try again</option>';
+            hintEl.textContent  = 'Could not fetch ports. Please refresh.';
+        });
+    }
+
+    // ── Origin wiring ─────────────────────────────────────────────
+    const originCountryEl = document.getElementById('origin_country_id');
+    const originPortEl    = document.getElementById('origin_port_id');
+    const originHintEl    = document.getElementById('origin_port_hint');
+    const originRiskBadge = document.getElementById('origin_risk_badge');
+
+    originCountryEl.addEventListener('change', function () {
+        loadPorts(this.value, originPortEl, originHintEl);
+        loadCountryRisk(this.value, originRiskBadge);
+    });
+
+    // ── Destination wiring ────────────────────────────────────────
+    const destCountryEl = document.getElementById('destination_country_id');
+    const destPortEl    = document.getElementById('destination_port_id');
+    const destHintEl    = document.getElementById('destination_port_hint');
+    const destRiskBadge = document.getElementById('dest_risk_badge');
+
+    destCountryEl.addEventListener('change', function () {
+        loadPorts(this.value, destPortEl, destHintEl);
+        loadCountryRisk(this.value, destRiskBadge);
+    });
+
+    // ── Re-populate on validation failure (old() values) ─────────
+    const initOriginCountry = originCountryEl.value;
+    if (initOriginCountry) {
+        loadPorts(initOriginCountry, originPortEl, originHintEl, oldOrigin);
+        loadCountryRisk(initOriginCountry, originRiskBadge);
+    }
+
+    const initDestCountry = destCountryEl.value;
+    if (initDestCountry) {
+        loadPorts(initDestCountry, destPortEl, destHintEl, oldDest);
+        loadCountryRisk(initDestCountry, destRiskBadge);
+    }
+
+}());
+</script>
 @endsection

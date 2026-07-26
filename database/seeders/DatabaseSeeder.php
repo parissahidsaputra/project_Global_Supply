@@ -19,6 +19,7 @@ class DatabaseSeeder extends Seeder
             RoleSeeder::class,
             UserSeeder::class,
             PortSeeder::class,
+            GlobalPortSeeder::class,
             ShippingRouteSeeder::class,
         ]);
     }

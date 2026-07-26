@@ -15,10 +15,11 @@ class WeatherController extends Controller
         $this->weatherService = $weatherService;
     }
 
-    public function index()
+    public function index(Request $request)
     {
-        $weatherData = $this->weatherService->getPaginated(10);
-        return view('weather.index', compact('weatherData'));
+        $search      = $request->query('search');
+        $weatherData = $this->weatherService->getPaginated(15, $search ?: null);
+        return view('weather.index', compact('weatherData', 'search'));
     }
 
     public function sync()

@@ -23,9 +23,9 @@ class WeatherService
         $this->apiUrl = 'https://api.open-meteo.com/v1/forecast';
     }
 
-    public function getPaginated(int $perPage = 10)
+    public function getPaginated(int $perPage = 10, ?string $search = null)
     {
-        return $this->weatherRepository->getPaginated($perPage);
+        return $this->weatherRepository->getPaginated($perPage, $search);
     }
 
     private function getWeatherCondition($code): string

@@ -47,9 +47,29 @@ class ShipmentController extends Controller
 
     public function show(Shipment $shipment)
     {
-        $shipment->load(['originCountry', 'destinationCountry', 'originPort', 'destinationPort']);
+        $shipment->load([
+            'originCountry', 'destinationCountry',
+            'originPort', 'destinationPort',
+        ]);
 
-        return view('shipments.show', compact('shipment'));
+        // Run the risk engine using live data
+        $risk = \App\Http\Controllers\ShipmentPlanningController::calculateRisk($shipment);
+
+        // Haversine distance between ports
+        $distanceKm  = null;
+        $transitDays = null;
+        if ($shipment->originPort?->latitude && $shipment->destinationPort?->latitude) {
+            $planner     = new \App\Http\Controllers\ShipmentPlanningController($this->shipmentService);
+            $distanceKm  = round($planner->haversine(
+                (float) $shipment->originPort->latitude,
+                (float) $shipment->originPort->longitude,
+                (float) $shipment->destinationPort->latitude,
+                (float) $shipment->destinationPort->longitude
+            ));
+            $transitDays = max(1, (int) round($distanceKm / 600));
+        }
+
+        return view('shipments.show', compact('shipment', 'risk', 'distanceKm', 'transitDays'));
     }
 
     public function edit(Shipment $shipment)

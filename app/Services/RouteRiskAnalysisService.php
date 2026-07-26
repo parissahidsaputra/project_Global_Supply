@@ -149,60 +149,8 @@ class RouteRiskAnalysisService
      */
     private function calculateCountryRisk(int $countryId): float
     {
-        $weather = WeatherData::where('country_id', $countryId)
-            ->where('status', 'Active')
-            ->latest('observation_time')
-            ->first();
-
-        if (!$weather) {
-            // No data → treat as medium-unknown risk
-            return 50.0;
-        }
-
-        $score = 0.0;
-
-        // Temperature component (0–40 pts)
-        // Very cold (<-10°C) or very hot (>40°C) → high contribution
-        $temp = (float) ($weather->temperature ?? 20);
-        if ($temp < -10 || $temp > 40) {
-            $score += 40;
-        } elseif ($temp < 0 || $temp > 35) {
-            $score += 25;
-        } elseif ($temp < 5 || $temp > 30) {
-            $score += 10;
-        }
-
-        // Wind speed component (0–30 pts)
-        $wind = (float) ($weather->wind_speed ?? 0);
-        if ($wind > 80) {
-            $score += 30;
-        } elseif ($wind > 50) {
-            $score += 20;
-        } elseif ($wind > 30) {
-            $score += 10;
-        } elseif ($wind > 15) {
-            $score += 5;
-        }
-
-        // Condition component (0–30 pts)
-        $condition = strtolower($weather->weather_condition ?? '');
-        $highRiskConditions   = ['thunderstorm', 'heavy rain', 'heavy snow', 'violent', 'blizzard'];
-        $mediumRiskConditions = ['moderate rain', 'moderate snow', 'fog', 'drizzle', 'rain shower'];
-
-        foreach ($highRiskConditions as $keyword) {
-            if (str_contains($condition, $keyword)) {
-                $score += 30;
-                break;
-            }
-        }
-        foreach ($mediumRiskConditions as $keyword) {
-            if (str_contains($condition, $keyword)) {
-                $score += 15;
-                break;
-            }
-        }
-
-        return min(round($score, 2), 100.0);
+        $risk = app(\App\Repositories\DashboardRepositoryInterface::class)->computeCountryRiskScore($countryId);
+        return (float) $risk['total_score'];
     }
 
     /**
@@ -211,47 +159,8 @@ class RouteRiskAnalysisService
      */
     private function calculateWeatherRisk(int $countryId): float
     {
-        $weather = WeatherData::where('country_id', $countryId)
-            ->where('status', 'Active')
-            ->latest('observation_time')
-            ->first();
-
-        if (!$weather) {
-            return 40.0; // Unknown → moderate default
-        }
-
-        $score = 0.0;
-
-        // Wind risk (0–60 pts)
-        $wind = (float) ($weather->wind_speed ?? 0);
-        if ($wind > 100) {
-            $score += 60;
-        } elseif ($wind > 60) {
-            $score += 40;
-        } elseif ($wind > 30) {
-            $score += 20;
-        } elseif ($wind > 15) {
-            $score += 8;
-        }
-
-        // Condition risk (0–40 pts)
-        $condition = strtolower($weather->weather_condition ?? '');
-        $severeConditions    = ['thunderstorm', 'violent', 'heavy snow', 'blizzard'];
-        $moderateConditions  = ['moderate rain', 'fog', 'moderate snow', 'rain shower', 'drizzle'];
-
-        foreach ($severeConditions as $keyword) {
-            if (str_contains($condition, $keyword)) {
-                $score += 40;
-                break;
-            }
-        }
-        foreach ($moderateConditions as $keyword) {
-            if (str_contains($condition, $keyword)) {
-                $score += 20;
-                break;
-            }
-        }
-
-        return min(round($score, 2), 100.0);
+        $risk = app(\App\Repositories\DashboardRepositoryInterface::class)->computeCountryRiskScore($countryId);
+        // The weather_score is 0-25. We scale it to 0-100 since the route formula uses weights on a 0-100 scale.
+        return (float) ($risk['weather_score'] * 4);
     }
 }

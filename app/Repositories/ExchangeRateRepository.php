@@ -15,4 +15,18 @@ class ExchangeRateRepository implements ExchangeRateRepositoryInterface
     {
         return ExchangeRate::with('country')->paginate($perPage);
     }
+
+    public function getAllWithCountry()
+    {
+        return ExchangeRate::with('country')
+            ->whereHas('country', fn($q) => $q->where('status', 'Active'))
+            ->get();
+    }
+
+    public function findByCountry(int $countryId): ?\App\Models\ExchangeRate
+    {
+        return ExchangeRate::where('country_id', $countryId)
+            ->latest('updated_at')
+            ->first();
+    }
 }

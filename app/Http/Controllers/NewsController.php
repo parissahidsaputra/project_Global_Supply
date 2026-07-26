@@ -7,27 +7,22 @@ use App\Services\NewsService;
 
 class NewsController extends Controller
 {
-    protected $newsService;
-
-    public function __construct(NewsService $newsService)
-    {
-        $this->newsService = $newsService;
-    }
+    public function __construct(protected NewsService $newsService) {}
 
     public function index()
     {
-        $newsArticles = $this->newsService->getPaginated(10);
+        $newsArticles = $this->newsService->getPaginated(12);
         return view('news.index', compact('newsArticles'));
     }
 
+    /**
+     * Trigger a fresh GNews topic-feed sync (called manually or via scheduler).
+     */
     public function sync()
     {
         $result = $this->newsService->syncNews();
-        
-        if ($result['success']) {
-            return redirect()->route('news.index')->with('success', $result['message']);
-        }
-        
-        return redirect()->route('news.index')->with('error', $result['message']);
+
+        $key = $result['success'] ? 'success' : 'error';
+        return redirect()->route('news.index')->with($key, $result['message']);
     }
 }

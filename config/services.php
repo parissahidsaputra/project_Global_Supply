@@ -51,8 +51,8 @@ return [
     ],
 
     'news' => [
-        'base_url' => env('NEWS_API_URL'),
-        'key' => env('NEWS_API_KEY'),
+        'base_url' => env('GNEWS_BASE_URL', env('NEWS_API_URL', 'https://gnews.io/api/v4')),
+        'key'      => env('GNEWS_API_KEY',  env('NEWS_API_KEY')),
     ],
 
 ];

@@ -7,35 +7,29 @@ use App\Services\NewsService;
 
 class SyncNewsCommand extends Command
 {
-    /**
-     * The name and signature of the console command.
-     *
-     * @var string
-     */
-    protected $signature = 'sync:news';
+    protected $signature   = 'sync:news {--country : Also sync per-country articles}';
+    protected $description = 'Synchronise news articles from GNews API';
 
-    /**
-     * The console command description.
-     *
-     * @var string
-     */
-    protected $description = 'Synchronize news articles from News API';
-
-    /**
-     * Execute the console command.
-     */
-    public function handle(NewsService $newsService)
+    public function handle(NewsService $newsService): int
     {
-        $this->info('Starting News API synchronization...');
-        
+        $this->info('Starting GNews supply-chain feed sync...');
+
+        // Always sync the global topic feed
         $result = $newsService->syncNews();
-        
+
         if ($result['success']) {
             $this->info($result['message']);
-            return Command::SUCCESS;
         } else {
-            $this->error($result['message']);
-            return Command::FAILURE;
+            $this->warn($result['message']);
         }
+
+        // Optionally also sync per-country
+        if ($this->option('country')) {
+            $this->info('Syncing per-country news...');
+            $r2 = $newsService->syncNewsByCountry();
+            $this->info($r2['message']);
+        }
+
+        return $result['success'] ? Command::SUCCESS : Command::FAILURE;
     }
 }
